@@ -1385,3 +1385,15 @@ a { color: inherit; }
 
 .row__value,
 .qcard__value { unicode-bidi: plaintext; }
+
+/* RTL（阿拉伯语）：拉丁字母/数字串单独隔离，避免句点、间隔点被挤到视觉左侧 */
+[dir='rtl'] .ident__company,
+[dir='rtl'] .hero__role em,
+[dir='rtl'] .qcard__value,
+[dir='rtl'] .row__value,
+[dir='rtl'] .badges li,
+[dir='rtl'] .chips li {
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+[dir='rtl'] .ident__company { text-align: right; }
