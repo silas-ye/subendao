@@ -1,6 +1,6 @@
 window.CARD = {
   "meta": {
-    "version": "1.0.5",
+    "version": "1.0.6",
     "updatedAt": "2026-12-01",
     "themeColor": "#0E0D0B"
   },
@@ -12,7 +12,7 @@ window.CARD = {
     "department": "International Sales",
     "location": "Luoyang, Henan, China",
     "timezone": "GMT+8",
-    "bio": "洛阳大志塑料（DAZI）全资子公司，4 座现代化工厂与 10 万级无尘车间；提供塑料原料一站式采购与技术咨询，常备 1200+ 品类，通过 ISO 体系认证，产品出口 80+ 国家。",
+    "bio": "河南塑本道是洛阳大资塑业公司的全资子公司，拥有四座现代化工厂。我们提供一站式塑料原材料采购和技术咨询服务，供应超过 1200 种塑料制品，持有 ISO 及其他官方认证；产品远销全球 80 多个国家，并提供可靠的专业支持。",
     "name": "Sales Team",
     "familyName": "Team",
     "givenName": "Sales",
