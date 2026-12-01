@@ -781,14 +781,15 @@ a { color: inherit; }
   margin-top: 16px;
   padding: clamp(20px, 3.4vw, 38px);
   border-radius: 22px;
+  border: 1px solid var(--line);
   background:
-    radial-gradient(120% 90% at 100% 0%, rgba(255, 255, 255, 0.16), transparent 58%),
-    linear-gradient(158deg, #ff6a37, #e64d12 58%, #c8410b);
-  color: #1b0f08;
+    radial-gradient(90% 120% at 100% 0%, rgba(255, 255, 255, 0.05), transparent 62%),
+    linear-gradient(158deg, rgba(32, 32, 35, 0.92), rgba(12, 12, 14, 0.96) 62%);
+  color: var(--paper);
   display: grid;
   gap: 18px;
   overflow: hidden;
-  box-shadow: 0 30px 70px -44px rgba(255, 90, 31, 0.9);
+  box-shadow: 0 30px 70px -50px rgba(0, 0, 0, 0.95);
   animation: rise 0.65s cubic-bezier(0.16, 0.84, 0.34, 1) both;
   animation-delay: 0.22s;
 }
@@ -798,10 +799,10 @@ a { color: inherit; }
   position: absolute;
   inset: 0;
   pointer-events: none;
-  opacity: 0.28;
+  opacity: 0.6;
   background-image:
-    linear-gradient(rgba(0, 0, 0, 0.16) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(0, 0, 0, 0.16) 1px, transparent 1px);
+    linear-gradient(rgba(242, 238, 230, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(242, 238, 230, 0.05) 1px, transparent 1px);
   background-size: 46px 46px;
   -webkit-mask-image: radial-gradient(120% 100% at 0% 0%, #000, transparent 68%);
   mask-image: radial-gradient(120% 100% at 0% 0%, #000, transparent 68%);
@@ -809,8 +810,8 @@ a { color: inherit; }
 
 .quote > * { position: relative; z-index: 1; }
 
-.eyebrow--onfill { color: rgba(27, 15, 8, 0.62); }
-.eyebrow--onfill span { color: rgba(27, 15, 8, 0.45); }
+.eyebrow--onfill { color: var(--orange); }
+.eyebrow--onfill span { color: rgba(255, 90, 31, 0.55); }
 
 .quote__title {
   margin: 0 0 14px;
@@ -819,7 +820,7 @@ a { color: inherit; }
   font-size: clamp(30px, 6.4vw, 46px);
   line-height: 1;
   letter-spacing: 0.002em;
-  color: #180d06;
+  color: var(--paper);
 }
 
 .quote__lead {
@@ -827,14 +828,14 @@ a { color: inherit; }
   max-width: 46ch;
   font-size: 13px;
   line-height: 1.75;
-  color: rgba(27, 15, 8, 0.78);
+  color: rgba(242, 238, 230, 0.66);
 }
 
 .quote__strong {
   margin: 0 0 18px;
   font-size: 12.5px;
   font-weight: 600;
-  color: #180d06;
+  color: var(--paper);
 }
 
 .quote__cta { display: flex; flex-wrap: wrap; gap: 8px; }
@@ -845,7 +846,7 @@ a { color: inherit; }
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 12px;
   padding-top: 14px;
-  border-top: 1px solid rgba(27, 15, 8, 0.18);
+  border-top: 1px solid var(--line);
 }
 
 .quote__stat { display: flex; flex-direction: column; gap: 3px; }
@@ -855,13 +856,13 @@ a { color: inherit; }
   font-weight: 700;
   font-size: 24px;
   line-height: 1;
-  color: #180d06;
+  color: var(--orange);
 }
 
 .quote__stat span {
   font-size: 9.5px;
   letter-spacing: 0.12em;
-  color: rgba(27, 15, 8, 0.6);
+  color: rgba(242, 238, 230, 0.5);
 }
 
 .btn--paper {
