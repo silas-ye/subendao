@@ -1397,3 +1397,11 @@ a { color: inherit; }
   unicode-bidi: isolate;
 }
 [dir='rtl'] .ident__company { text-align: right; }
+
+/* 报价区按钮的「未补充」占位态：保留位置但不误导为可点 */
+.btn.is-pending {
+  opacity: 0.42;
+  border-style: dashed;
+  cursor: default;
+  box-shadow: none;
+}

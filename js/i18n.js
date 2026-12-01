@@ -25,6 +25,10 @@ window.I18N = {
   dict: {
     /* ---------------- English ---------------- */
     en: {
+      'WhatsApp me': 'WhatsApp me',
+      'Email': 'Email',
+      'Online showroom': 'Online showroom',
+      '未补充，暂不可点': 'Not filled in yet',
       '电子名片': 'Business card',
       '待补充，暂无可复制内容': 'To be added — nothing to copy yet',
       '复制 ': 'Copy ',
@@ -80,6 +84,10 @@ window.I18N = {
 
     /* ---------------- Español ---------------- */
     es: {
+      'WhatsApp me': 'WhatsApp',
+      'Email': 'Correo',
+      'Online showroom': 'Showroom online',
+      '未补充，暂不可点': 'Pendiente',
       '电子名片': 'Tarjeta de visita',
       '待补充，暂无可复制内容': 'Pendiente: aún no hay nada que copiar',
       '复制 ': 'Copiar ',
@@ -135,6 +143,10 @@ window.I18N = {
 
     /* ---------------- Français ---------------- */
     fr: {
+      'WhatsApp me': 'WhatsApp',
+      'Email': 'E-mail',
+      'Online showroom': 'Salle d’exposition',
+      '未补充，暂不可点': 'À compléter',
       '电子名片': 'Carte de visite',
       '待补充，暂无可复制内容': 'À compléter : rien à copier pour l’instant',
       '复制 ': 'Copier ',
@@ -190,6 +202,10 @@ window.I18N = {
 
     /* ---------------- Deutsch ---------------- */
     de: {
+      'WhatsApp me': 'WhatsApp',
+      'Email': 'E-Mail',
+      'Online showroom': 'Online-Showroom',
+      '未补充，暂不可点': 'Noch offen',
       '电子名片': 'Visitenkarte',
       '待补充，暂无可复制内容': 'Noch offen — noch nichts zu kopieren',
       '复制 ': 'Kopieren: ',
@@ -245,6 +261,10 @@ window.I18N = {
 
     /* ---------------- Português ---------------- */
     pt: {
+      'WhatsApp me': 'WhatsApp',
+      'Email': 'E-mail',
+      'Online showroom': 'Showroom online',
+      '未补充，暂不可点': 'Pendente',
       '电子名片': 'Cartão de visita',
       '待补充，暂无可复制内容': 'Pendente — ainda sem conteúdo para copiar',
       '复制 ': 'Copiar ',
@@ -300,6 +320,10 @@ window.I18N = {
 
     /* ---------------- Русский ---------------- */
     ru: {
+      'WhatsApp me': 'WhatsApp',
+      'Email': 'Почта',
+      'Online showroom': 'Онлайн-витрина',
+      '未补充，暂不可点': 'Не заполнено',
       '电子名片': 'Визитная карточка',
       '待补充，暂无可复制内容': 'Уточняется — пока нечего копировать',
       '复制 ': 'Копировать: ',
@@ -355,6 +379,10 @@ window.I18N = {
 
     /* ---------------- العربية ---------------- */
     ar: {
+      'WhatsApp me': 'واتساب',
+      'Email': 'البريد',
+      'Online showroom': 'صالة العرض',
+      '未补充，暂不可点': 'سيُضاف لاحقًا',
       '电子名片': 'بطاقة عمل',
       '待补充，暂无可复制内容': 'سيُضاف لاحقًا — لا يوجد ما يُنسخ بعد',
       '复制 ': 'نسخ ',
@@ -410,6 +438,10 @@ window.I18N = {
 
     /* ---------------- 日本語 ---------------- */
     ja: {
+      'WhatsApp me': 'WhatsApp',
+      'Email': 'メール',
+      'Online showroom': 'オンライン展示',
+      '未补充，暂不可点': '未記入',
       '电子名片': '名刺',
       '待补充，暂无可复制内容': '未記入のためコピーできません',
       '复制 ': 'コピー: ',
@@ -465,6 +497,10 @@ window.I18N = {
 
     /* ---------------- हिन्दी ---------------- */
     hi: {
+      'WhatsApp me': 'WhatsApp',
+      'Email': 'ईमेल',
+      'Online showroom': 'ऑनलाइन शोरूम',
+      '未补充，暂不可点': 'अभी अपूर्ण',
       '电子名片': 'विज़िटिंग कार्ड',
       '待补充，暂无可复制内容': 'अभी अपूर्ण — कॉपी करने के लिए कुछ नहीं',
       '复制 ': 'कॉपी करें: ',

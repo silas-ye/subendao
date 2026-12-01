@@ -203,6 +203,22 @@
       ar: 'مركبات مخصصة',
       ja: 'カスタムコンパウンド',
       hi: 'कस्टम कंपाउंड'
+    },
+    {
+      en: 'WhatsApp me',
+      zh: 'WhatsApp 联系'
+    },
+    {
+      en: 'Email',
+      zh: '邮件'
+    },
+    {
+      en: 'Online showroom',
+      zh: '在线展厅'
+    },
+    {
+      en: 'Not filled in yet',
+      zh: '未补充，暂不可点'
     }
   ];
 

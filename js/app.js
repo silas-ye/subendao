@@ -334,26 +334,42 @@
       grid.appendChild(card);
     });
 
-    /* 左侧按钮：有什么数据就出什么，一个都没有时退化为「复制名片信息」 */
+    /* 左侧按钮：始终渲染两个固定入口；缺失数据的先置灰占位，补上后自动变成可点链接 */
     if (cta) {
-      var items = [];
-      if (wa.number) items.push({ label: 'WhatsApp me', href: 'https://wa.me/' + wa.number, icon: 'wa' });
-      if (c.email) items.push({ label: 'Email', href: 'mailto:' + c.email, icon: 'mail' });
-      if (c.website) items.push({ label: 'Online showroom', href: c.website, icon: 'globe' });
+      var items = [
+        {
+          label: 'WhatsApp me',
+          icon: 'wa',
+          href: wa.number ? 'https://wa.me/' + String(wa.number).replace(/[^0-9]/g, '') : '',
+          ready: !!wa.number
+        },
+        {
+          label: 'Email',
+          icon: 'mail',
+          href: c.email ? 'mailto:' + c.email : '',
+          ready: !!c.email
+        }
+      ];
+      if (c.website) items.push({ label: 'Online showroom', icon: 'globe', href: c.website, ready: true });
 
       items.forEach(function (item) {
-        var link = el('a', 'btn btn--paper');
-        link.href = item.href;
-        if (/^https?:/i.test(item.href)) {
-          link.target = '_blank';
-          link.rel = 'noopener';
+        var node;
+        if (item.ready) {
+          node = el('a', 'btn btn--paper');
+          node.href = item.href;
+          if (/^https?:/i.test(item.href)) {
+            node.target = '_blank';
+            node.rel = 'noopener';
+          }
+        } else {
+          node = el('span', 'btn btn--paper is-pending');
+          node.setAttribute('aria-disabled', 'true');
+          node.setAttribute('title', '未补充，暂不可点');
         }
-        link.appendChild(icon('i-' + item.icon));
-        link.appendChild(document.createTextNode(item.label));
-        cta.appendChild(link);
+        node.appendChild(icon('i-' + item.icon));
+        node.appendChild(document.createTextNode(item.label));
+        cta.appendChild(node);
       });
-
-      /* 没有联系方式时这里留空，复制入口已移到首屏数据条右侧 */
     }
 
     /* 报价区自带的小二维码（和主名片同内容，尺寸更小） */
