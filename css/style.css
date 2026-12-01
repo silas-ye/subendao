@@ -879,9 +879,10 @@ a { color: inherit; }
   flex-direction: column;
   gap: 9px;
   padding: 12px 13px 13px;
+  border: 1px solid rgba(242, 238, 230, 0.08);
   border-radius: 10px;
-  background: #f8f4ec;
-  box-shadow: 0 14px 30px -24px rgba(0, 0, 0, 0.75);
+  background: linear-gradient(165deg, rgba(52, 52, 56, 0.94), rgba(14, 14, 16, 0.97));
+  box-shadow: inset 0 1px 0 rgba(242, 238, 230, 0.07), 0 16px 32px -26px #000;
 }
 
 /* 店铺卡：整行铺开，横向排布，和上方四张方卡区分层次 */
@@ -916,7 +917,7 @@ a { color: inherit; }
   font-size: 12px;
   font-weight: 800;
   letter-spacing: 0.1em;
-  color: #1b0f08;
+  color: rgba(242, 238, 230, 0.66);
 }
 
 .qcard__icon svg {
@@ -942,10 +943,10 @@ a { color: inherit; }
   width: 26px;
   height: 26px;
   padding: 0;
-  border: 1px solid rgba(27, 15, 8, 0.14);
+  border: 1px solid rgba(242, 238, 230, 0.14);
   border-radius: 7px;
-  background: rgba(255, 255, 255, 0.7);
-  color: rgba(27, 15, 8, 0.55);
+  background: rgba(242, 238, 230, 0.07);
+  color: rgba(242, 238, 230, 0.45);
   cursor: pointer;
   transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
 }
@@ -981,7 +982,7 @@ a { color: inherit; }
   font-size: 15px;
   letter-spacing: 0.02em;
   font-variant-numeric: tabular-nums;
-  color: #1b0f08;
+  color: var(--orange);
   overflow-wrap: anywhere;
 }
 
@@ -1012,8 +1013,8 @@ a { color: inherit; }
 
 /* 未填写时的占位卡：保留版式，但不假装有联系方式 */
 .qcard--todo {
-  background: #f1ebe0;
-  border: 1px dashed rgba(27, 15, 8, 0.2);
+  background: rgba(242, 238, 230, 0.03);
+  border: 1px dashed rgba(242, 238, 230, 0.18);
   box-shadow: none;
 }
 /* 未填写的卡片显示浅灰占位文字；空的店铺通栏条直接收起 */
@@ -1022,12 +1023,12 @@ a { color: inherit; }
   font-family: var(--body);
   font-size: 12.5px;
   font-weight: 400;
-  color: rgba(27, 15, 8, 0.42);
+  color: rgba(242, 238, 230, 0.42);
   letter-spacing: 0.02em;
 }
 
 .qcard--todo.qcard--wide { display: none; }
-.qcard--todo .qcard__icon svg { stroke: rgba(27, 15, 8, 0.24); }
+.qcard--todo .qcard__icon svg { stroke: rgba(242, 238, 230, 0.28); }
 
 /* 手机上就是 2×2，别把五张卡拉成一长列 */
 @media (min-width: 340px) {
@@ -1329,7 +1330,7 @@ a { color: inherit; }
     border-radius: 11px;
   }
 
-  .hero__contacts .qcard__label { font-size: 13px; font-weight: 800; letter-spacing: 0.05em; line-height: 1.2; color: #1b0f08; }
+  .hero__contacts .qcard__label { font-size: 13px; font-weight: 800; letter-spacing: 0.05em; line-height: 1.2; color: rgba(242, 238, 230, 0.66); }
   .hero__contacts .qcard__value { font-size: 15px; line-height: 1.35; letter-spacing: 0.02em; }
   .hero__contacts .qcard__btns { gap: 5px; margin-top: 2px; }
   .hero__contacts .qcard__btns .mini { font-size: 9.5px; padding: 2px 6px; line-height: 1.4; }
