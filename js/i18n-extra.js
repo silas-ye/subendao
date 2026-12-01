@@ -109,16 +109,28 @@
       hi: 'क्लास 100k क्लीनरूम'
     },
     {
-      en: 'Since 2014 · 10+ years polymer export',
-      zh: '2014 年成立 · 10 年以上聚合物出口',
-      es: 'Desde 2014 · +10 años exportando polímeros',
-      fr: "Depuis 2014 · +10 ans d’export de polymères",
-      de: 'Seit 2014 · 10+ Jahre Polymer-Export',
-      pt: 'Desde 2014 · +10 anos exportando polímeros',
-      ru: 'С 2014 года · 10+ лет экспорта полимеров',
-      ar: 'منذ 2014 · أكثر من 10 سنوات في تصدير البوليمرات',
-      ja: '2014 年設立 · ポリマー輸出 10 年以上',
-      hi: '2014 से · 10+ वर्ष पॉलिमर निर्यात'
+      en: 'Since 2022 · 3+ years polymer export',
+      zh: '2022 年成立 · 3 年以上聚合物出口',
+      es: 'Desde 2022 · +3 años exportando polímeros',
+      fr: 'Depuis 2022 · +3 ans d’export de polymères',
+      de: 'Seit 2022 · 3+ Jahre Polymer-Export',
+      pt: 'Desde 2022 · +3 anos exportando polímeros',
+      ru: 'С 2022 года · 3+ года экспорта полимеров',
+      ar: 'منذ 2022 · أكثر من 3 سنوات في تصدير البوليمرات',
+      ja: '2022 年設立 · ポリマー輸出 3 年以上',
+      hi: '2022 से · 3+ वर्ष पॉलिमर निर्यात'
+    },
+    {
+      en: 'Wholly-owned by Luoyang Dazi Plastic Industry',
+      zh: '洛阳大志塑料全资子公司',
+      es: 'Filial 100 % de Luoyang Dazi Plastic Industry',
+      fr: 'Filiale à 100 % de Luoyang Dazi Plastic Industry',
+      de: '100 %-Tochter von Luoyang Dazi Plastic Industry',
+      pt: 'Subsidiária integral da Luoyang Dazi Plastic Industry',
+      ru: '100 % дочерняя компания Luoyang Dazi Plastic Industry',
+      ar: 'مملوكة بالكامل لشركة Luoyang Dazi Plastic Industry',
+      ja: '洛陽大志塑料の100%子会社',
+      hi: 'Luoyang Dazi Plastic Industry का पूर्ण स्वामित्व'
     },
     {
       en: 'Luoyang, Henan, China',

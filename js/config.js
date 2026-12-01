@@ -1,6 +1,6 @@
 window.CARD = {
   "meta": {
-    "version": "1.0.4",
+    "version": "1.0.5",
     "updatedAt": "2026-12-01",
     "themeColor": "#0E0D0B"
   },
@@ -12,7 +12,7 @@ window.CARD = {
     "department": "International Sales",
     "location": "Luoyang, Henan, China",
     "timezone": "GMT+8",
-    "bio": "4 座工厂，10 万级无尘车间；PP / PE / ABS / PVC / PET 等十类原生树脂一站式供应，常备 1200+ 品类，出口 80+ 国家。",
+    "bio": "洛阳大志塑料（DAZI）全资子公司，4 座现代化工厂与 10 万级无尘车间；提供塑料原料一站式采购与技术咨询，常备 1200+ 品类，通过 ISO 体系认证，产品出口 80+ 国家。",
     "name": "Sales Team",
     "familyName": "Team",
     "givenName": "Sales",
@@ -36,12 +36,12 @@ window.CARD = {
     {
       "icon": "globe",
       "label": "主营 / Main Lines",
-      "value": "PP · PE · ABS · PVC · PET · PC · POM · EVA · SBS · POE"
+      "value": "PP（均聚/共聚）· PE（HDPE/LDPE/LLDPE）· PS（GPPS）· ABS（标准/阻燃）"
     },
     {
       "icon": "check",
       "label": "定制 / Customization",
-      "value": "定制化合物 · OEM / ODM"
+      "value": "定制配方 · OEM / ODM"
     },
     {
       "icon": "truck",
@@ -51,7 +51,7 @@ window.CARD = {
   ],
   "stats": [
     {
-      "value": "2014",
+      "value": "2022",
       "label": "成立年份"
     },
     {
@@ -81,8 +81,12 @@ window.CARD = {
       "v": "ISO 9001 / 14001 / OHSAS 18001 / 22000 (Intertek)"
     },
     {
+      "k": "归属",
+      "v": "Wholly-owned by Luoyang Dazi Plastic Industry"
+    },
+    {
       "k": "经验",
-      "v": "Since 2014 · 10+ years polymer export"
+      "v": "Since 2022 · 3+ years polymer export"
     }
   ],
   "badges": [
@@ -94,6 +98,7 @@ window.CARD = {
   "capabilities": [
     "PP",
     "PE",
+    "PS",
     "ABS",
     "PVC",
     "PET",

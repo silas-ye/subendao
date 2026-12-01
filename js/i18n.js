@@ -25,6 +25,11 @@ window.I18N = {
   dict: {
     /* ---------------- English ---------------- */
     en: {
+      '洛阳大志塑料（DAZI）全资子公司，4 座现代化工厂与 10 万级无尘车间；提供塑料原料一站式采购与技术咨询，常备 1200+ 品类，通过 ISO 体系认证，产品出口 80+ 国家。': 'A wholly-owned subsidiary of Luoyang Dazi Plastic Industry, we operate four modern plants and a 100,000-level dust-free workshop. One-stop plastic raw-material procurement and technical consulting, 1,200+ items in stock, ISO-certified quality, exporting to 80+ countries.',
+      'PP（均聚/共聚）· PE（HDPE/LDPE/LLDPE）· PS（GPPS）· ABS（标准/阻燃）': 'PP (homo/copolymer) · PE (HDPE/LDPE/LLDPE) · PS (GPPS) · ABS (standard & flame-retardant)',
+      '定制配方 · OEM / ODM': 'Custom formulation · OEM / ODM',
+      '一站式原料采购与技术咨询，支持原厂检测报告与 IMDG 合规包装，样品可快速寄送。': 'One-stop raw-material procurement and technical consulting, mill test reports, IMDG-compliant packing and fast sample dispatch.',
+      '归属': 'Ownership',
       '保存到通讯录': 'Save to contacts',
       '拨打电话': 'Call now',
       '复制名片信息': 'Copy card info',
@@ -35,7 +40,6 @@ window.I18N = {
       '塑料品类': 'Plastic items',
       '扫码保存联系人 · Scan to add': 'Scan to add contact',
       '点右侧按钮一键复制；电话与邮箱填好后会自动出现拨号 / 发信入口。': 'Tap the icon to copy. Call and email buttons appear once those fields are filled.',
-      '支持定制配方、OEM / ODM、原厂检测报告与 IMDG 合规包装，样品可快速寄送。': 'Custom formulas, OEM / ODM, mill test reports and IMDG-compliant packing. Samples shipped fast.',
       '告诉我目标市场、数量和牌号要求，我会回你 CIF 报价、包装方案与交期；常备 1200+ 品类，样品可快速寄送。': 'Tell me your market, quantity and grade — I reply with CIF pricing, packing plan and lead time. 1200+ items in stock, samples shipped fast.',
       'English · 中文 · WhatsApp 都可以直接沟通。': 'We work in English, Chinese and WhatsApp.',
       '报价响应': 'Quote reply',
@@ -62,16 +66,18 @@ window.I18N = {
       '包装 / Packing': 'Packing',
       '定制 / Customization': 'Customization',
       '交付 / Delivery': 'Delivery',
-      '定制化合物 · OEM / ODM': 'Custom compound · OEM / ODM',
       '响应 / Response': 'Response',
       'ISO 9001 · 14001 · OHSAS 18001 · 22000（Intertek 审核）': 'ISO 9001 · 14001 · OHSAS 18001 · 22000 (Intertek audited)',
       '≤1h 报价响应 · 交易保障': 'Quote reply ≤1h · Trade Assurance',
-      '4 座工厂，10 万级无尘车间；PP / PE / ABS / PVC / PET 等十类原生树脂一站式供应，常备 1200+ 品类，出口 80+ 国家。':
-        '4 plants and a Class 100k cleanroom; one-stop supply of ten virgin resin grades, 1200+ items, exporting to 80+ countries.'
     },
 
     /* ---------------- Español ---------------- */
     es: {
+      '洛阳大志塑料（DAZI）全资子公司，4 座现代化工厂与 10 万级无尘车间；提供塑料原料一站式采购与技术咨询，常备 1200+ 品类，通过 ISO 体系认证，产品出口 80+ 国家。': 'Filial 100 % de Luoyang Dazi Plastic Industry: 4 plantas modernas y sala limpia clase 100.000. Compra integral de materias primas plásticas y asesoría técnica, más de 1.200 referencias, calidad certificada ISO y exportación a más de 80 países.',
+      'PP（均聚/共聚）· PE（HDPE/LDPE/LLDPE）· PS（GPPS）· ABS（标准/阻燃）': 'PP (homo/copolímero) · PE (HDPE/LDPE/LLDPE) · PS (GPPS) · ABS (estándar y retardante de llama)',
+      '定制配方 · OEM / ODM': 'Formulación a medida · OEM / ODM',
+      '一站式原料采购与技术咨询，支持原厂检测报告与 IMDG 合规包装，样品可快速寄送。': 'Compra integral de materias primas y asesoría técnica, informes de ensayo de fábrica, embalaje conforme a IMDG y envío rápido de muestras.',
+      '归属': 'Propiedad',
       '保存到通讯录': 'Guardar contacto',
       '拨打电话': 'Llamar',
       '复制名片信息': 'Copiar datos',
@@ -82,7 +88,6 @@ window.I18N = {
       '塑料品类': 'Referencias',
       '扫码保存联系人 · Scan to add': 'Escanee para guardar el contacto',
       '点右侧按钮一键复制；电话与邮箱填好后会自动出现拨号 / 发信入口。': 'Toque el icono para copiar. Los botones de llamada y correo aparecen al rellenar esos campos.',
-      '支持定制配方、OEM / ODM、原厂检测报告与 IMDG 合规包装，样品可快速寄送。': 'Fórmulas a medida, OEM / ODM, informes de ensayo y embalaje conforme a IMDG. Muestras rápidas.',
       '告诉我目标市场、数量和牌号要求，我会回你 CIF 报价、包装方案与交期；常备 1200+ 品类，样品可快速寄送。': 'Indíqueme mercado, cantidad y grado: le envío precio CIF, plan de embalaje y plazo. Más de 1200 referencias y muestras rápidas.',
       'English · 中文 · WhatsApp 都可以直接沟通。': 'Atendemos en español, inglés y WhatsApp.',
       '报价响应': 'Respuesta',
@@ -109,16 +114,18 @@ window.I18N = {
       '包装 / Packing': 'Embalaje',
       '定制 / Customization': 'Personalización',
       '交付 / Delivery': 'Entrega',
-      '定制化合物 · OEM / ODM': 'Compuesto a medida · OEM / ODM',
       '响应 / Response': 'Respuesta',
       'ISO 9001 · 14001 · OHSAS 18001 · 22000（Intertek 审核）': 'ISO 9001 · 14001 · OHSAS 18001 · 22000 (auditado por Intertek)',
       '≤1h 报价响应 · 交易保障': 'Respuesta ≤1h · Garantía Comercial',
-      '4 座工厂，10 万级无尘车间；PP / PE / ABS / PVC / PET 等十类原生树脂一站式供应，常备 1200+ 品类，出口 80+ 国家。':
-        '4 plantas y sala limpia clase 100k; suministro integral de diez grados de resina virgen, más de 1200 referencias y exportación a 80+ países.'
     },
 
     /* ---------------- Français ---------------- */
     fr: {
+      '洛阳大志塑料（DAZI）全资子公司，4 座现代化工厂与 10 万级无尘车间；提供塑料原料一站式采购与技术咨询，常备 1200+ 品类，通过 ISO 体系认证，产品出口 80+ 国家。': 'Filiale à 100 % de Luoyang Dazi Plastic Industry : 4 usines modernes et une salle blanche classe 100 000. Achat intégré de matières premières plastiques et conseil technique, plus de 1 200 références, qualité certifiée ISO, exportations vers plus de 80 pays.',
+      'PP（均聚/共聚）· PE（HDPE/LDPE/LLDPE）· PS（GPPS）· ABS（标准/阻燃）': 'PP (homo/copolymère) · PE (HDPE/LDPE/LLDPE) · PS (GPPS) · ABS (standard et ignifuge)',
+      '定制配方 · OEM / ODM': 'Formulation sur mesure · OEM / ODM',
+      '一站式原料采购与技术咨询，支持原厂检测报告与 IMDG 合规包装，样品可快速寄送。': 'Achat intégré de matières premières et conseil technique, rapports d’essais usine, emballage conforme IMDG et envoi rapide d’échantillons.',
+      '归属': 'Actionnariat',
       '保存到通讯录': 'Enregistrer le contact',
       '拨打电话': 'Appeler',
       '复制名片信息': 'Copier la fiche',
@@ -129,7 +136,6 @@ window.I18N = {
       '塑料品类': 'Références',
       '扫码保存联系人 · Scan to add': 'Scannez pour ajouter le contact',
       '点右侧按钮一键复制；电话与邮箱填好后会自动出现拨号 / 发信入口。': 'Touchez l’icône pour copier. Les boutons appel et e-mail apparaissent dès que ces champs sont renseignés.',
-      '支持定制配方、OEM / ODM、原厂检测报告与 IMDG 合规包装，样品可快速寄送。': 'Formules sur mesure, OEM / ODM, certificats d’analyse et emballage conforme IMDG. Échantillons rapides.',
       '告诉我目标市场、数量和牌号要求，我会回你 CIF 报价、包装方案与交期；常备 1200+ 品类，样品可快速寄送。': 'Indiquez marché, quantité et nuance : je réponds avec un prix CIF, un plan de colisage et un délai. Plus de 1200 références, échantillons rapides.',
       'English · 中文 · WhatsApp 都可以直接沟通。': 'Nous travaillons en français, anglais et WhatsApp.',
       '报价响应': 'Réponse devis',
@@ -156,16 +162,18 @@ window.I18N = {
       '包装 / Packing': 'Conditionnement',
       '定制 / Customization': 'Personnalisation',
       '交付 / Delivery': 'Livraison',
-      '定制化合物 · OEM / ODM': 'Compound sur mesure · OEM / ODM',
       '响应 / Response': 'Réponse',
       'ISO 9001 · 14001 · OHSAS 18001 · 22000（Intertek 审核）': 'ISO 9001 · 14001 · OHSAS 18001 · 22000 (audité par Intertek)',
       '≤1h 报价响应 · 交易保障': 'Réponse ≤1h · Garantie Commerciale',
-      '4 座工厂，10 万级无尘车间；PP / PE / ABS / PVC / PET 等十类原生树脂一站式供应，常备 1200+ 品类，出口 80+ 国家。':
-        '4 usines et une salle blanche classe 100k ; fourniture complète de dix nuances de résine vierge, plus de 1200 références, export vers 80+ pays.'
     },
 
     /* ---------------- Deutsch ---------------- */
     de: {
+      '洛阳大志塑料（DAZI）全资子公司，4 座现代化工厂与 10 万级无尘车间；提供塑料原料一站式采购与技术咨询，常备 1200+ 品类，通过 ISO 体系认证，产品出口 80+ 国家。': '100 %-Tochter von Luoyang Dazi Plastic Industry: 4 moderne Werke und ein Reinraum der Klasse 100.000. Komplettbeschaffung von Kunststoffrohstoffen und technische Beratung, über 1.200 Artikel, ISO-zertifizierte Qualität, Export in über 80 Länder.',
+      'PP（均聚/共聚）· PE（HDPE/LDPE/LLDPE）· PS（GPPS）· ABS（标准/阻燃）': 'PP (Homo/Copolymer) · PE (HDPE/LDPE/LLDPE) · PS (GPPS) · ABS (Standard und flammhemmend)',
+      '定制配方 · OEM / ODM': 'Individuelle Rezeptur · OEM / ODM',
+      '一站式原料采购与技术咨询，支持原厂检测报告与 IMDG 合规包装，样品可快速寄送。': 'Komplettbeschaffung von Rohstoffen und technische Beratung, Werksprüfberichte, IMDG-konforme Verpackung und schneller Musterversand.',
+      '归属': 'Eigentümer',
       '保存到通讯录': 'Kontakt speichern',
       '拨打电话': 'Anrufen',
       '复制名片信息': 'Kartendaten kopieren',
@@ -176,7 +184,6 @@ window.I18N = {
       '塑料品类': 'Artikel',
       '扫码保存联系人 · Scan to add': 'Scannen und Kontakt speichern',
       '点右侧按钮一键复制；电话与邮箱填好后会自动出现拨号 / 发信入口。': 'Symbol antippen zum Kopieren. Anruf- und E-Mail-Buttons erscheinen, sobald die Felder gefüllt sind.',
-      '支持定制配方、OEM / ODM、原厂检测报告与 IMDG 合规包装，样品可快速寄送。': 'Individuelle Rezepturen, OEM / ODM, Werkszeugnisse und IMDG-konforme Verpackung. Muster schnell versandt.',
       '告诉我目标市场、数量和牌号要求，我会回你 CIF 报价、包装方案与交期；常备 1200+ 品类，样品可快速寄送。': 'Nennen Sie Markt, Menge und Typ — Sie erhalten CIF-Preis, Verpackungsplan und Lieferzeit. Über 1200 Artikel, Muster schnell versandt.',
       'English · 中文 · WhatsApp 都可以直接沟通。': 'Wir arbeiten auf Deutsch, Englisch und WhatsApp.',
       '报价响应': 'Angebotsantwort',
@@ -203,16 +210,18 @@ window.I18N = {
       '包装 / Packing': 'Verpackung',
       '定制 / Customization': 'Individualisierung',
       '交付 / Delivery': 'Lieferung',
-      '定制化合物 · OEM / ODM': 'Individuelle Compounds · OEM / ODM',
       '响应 / Response': 'Antwort',
       'ISO 9001 · 14001 · OHSAS 18001 · 22000（Intertek 审核）': 'ISO 9001 · 14001 · OHSAS 18001 · 22000 (von Intertek geprüft)',
       '≤1h 报价响应 · 交易保障': 'Antwort ≤1h · Handelsgarantie',
-      '4 座工厂，10 万级无尘车间；PP / PE / ABS / PVC / PET 等十类原生树脂一站式供应，常备 1200+ 品类，出口 80+ 国家。':
-        '4 Werke und ein Reinraum der Klasse 100k; zehn Harzsorten aus einer Hand, über 1200 Artikel, Export in 80+ Länder.'
     },
 
     /* ---------------- Português ---------------- */
     pt: {
+      '洛阳大志塑料（DAZI）全资子公司，4 座现代化工厂与 10 万级无尘车间；提供塑料原料一站式采购与技术咨询，常备 1200+ 品类，通过 ISO 体系认证，产品出口 80+ 国家。': 'Subsidiária integral da Luoyang Dazi Plastic Industry: 4 fábricas modernas e sala limpa classe 100.000. Compra integrada de matérias-primas plásticas e consultoria técnica, mais de 1.200 itens, qualidade certificada ISO e exportação para mais de 80 países.',
+      'PP（均聚/共聚）· PE（HDPE/LDPE/LLDPE）· PS（GPPS）· ABS（标准/阻燃）': 'PP (homo/copolímero) · PE (HDPE/LDPE/LLDPE) · PS (GPPS) · ABS (padrão e antichama)',
+      '定制配方 · OEM / ODM': 'Formulação sob medida · OEM / ODM',
+      '一站式原料采购与技术咨询，支持原厂检测报告与 IMDG 合规包装，样品可快速寄送。': 'Compra integrada de matérias-primas e consultoria técnica, laudos de fábrica, embalagem conforme a IMDG e envio rápido de amostras.',
+      '归属': 'Controlo',
       '保存到通讯录': 'Salvar contato',
       '拨打电话': 'Ligar',
       '复制名片信息': 'Copiar dados',
@@ -223,7 +232,6 @@ window.I18N = {
       '塑料品类': 'Referências',
       '扫码保存联系人 · Scan to add': 'Escaneie para salvar o contato',
       '点右侧按钮一键复制；电话与邮箱填好后会自动出现拨号 / 发信入口。': 'Toque no ícone para copiar. Os botões de ligação e e-mail aparecem quando esses campos forem preenchidos.',
-      '支持定制配方、OEM / ODM、原厂检测报告与 IMDG 合规包装，样品可快速寄送。': 'Fórmulas sob medida, OEM / ODM, laudos de fábrica e embalagem conforme IMDG. Amostras rápidas.',
       '告诉我目标市场、数量和牌号要求，我会回你 CIF 报价、包装方案与交期；常备 1200+ 品类，样品可快速寄送。': 'Informe mercado, quantidade e tipo: respondo com preço CIF, plano de embalagem e prazo. Mais de 1200 itens, amostras rápidas.',
       'English · 中文 · WhatsApp 都可以直接沟通。': 'Atendemos em português, inglês e WhatsApp.',
       '报价响应': 'Resposta',
@@ -250,16 +258,18 @@ window.I18N = {
       '包装 / Packing': 'Embalagem',
       '定制 / Customization': 'Personalização',
       '交付 / Delivery': 'Entrega',
-      '定制化合物 · OEM / ODM': 'Composto sob medida · OEM / ODM',
       '响应 / Response': 'Resposta',
       'ISO 9001 · 14001 · OHSAS 18001 · 22000（Intertek 审核）': 'ISO 9001 · 14001 · OHSAS 18001 · 22000 (auditado pela Intertek)',
       '≤1h 报价响应 · 交易保障': 'Resposta ≤1h · Garantia Comercial',
-      '4 座工厂，10 万级无尘车间；PP / PE / ABS / PVC / PET 等十类原生树脂一站式供应，常备 1200+ 品类，出口 80+ 国家。':
-        '4 plantas e sala limpa classe 100k; fornecimento completo de dez tipos de resina virgem, mais de 1200 itens, exportação para 80+ países.'
     },
 
     /* ---------------- Русский ---------------- */
     ru: {
+      '洛阳大志塑料（DAZI）全资子公司，4 座现代化工厂与 10 万级无尘车间；提供塑料原料一站式采购与技术咨询，常备 1200+ 品类，通过 ISO 体系认证，产品出口 80+ 国家。': '100 % дочерняя компания Luoyang Dazi Plastic Industry: 4 современных завода и чистая зона класса 100 000. Комплексные закупки полимерного сырья и технический консалтинг, более 1200 позиций, качество по ISO, экспорт в более чем 80 стран.',
+      'PP（均聚/共聚）· PE（HDPE/LDPE/LLDPE）· PS（GPPS）· ABS（标准/阻燃）': 'PP (гомо/сополимер) · PE (HDPE/LDPE/LLDPE) · PS (GPPS) · ABS (стандарт и огнестойкий)',
+      '定制配方 · OEM / ODM': 'Индивидуальная рецептура · OEM / ODM',
+      '一站式原料采购与技术咨询，支持原厂检测报告与 IMDG 合规包装，样品可快速寄送。': 'Комплексные закупки сырья и технический консалтинг, заводские протоколы испытаний, упаковка по IMDG и быстрая отправка образцов.',
+      '归属': 'Собственник',
       '保存到通讯录': 'Сохранить контакт',
       '拨打电话': 'Позвонить',
       '复制名片信息': 'Копировать данные',
@@ -270,7 +280,6 @@ window.I18N = {
       '塑料品类': 'Позиций',
       '扫码保存联系人 · Scan to add': 'Отсканируйте, чтобы сохранить контакт',
       '点右侧按钮一键复制；电话与邮箱填好后会自动出现拨号 / 发信入口。': 'Нажмите значок, чтобы скопировать. Кнопки звонка и письма появятся после заполнения полей.',
-      '支持定制配方、OEM / ODM、原厂检测报告与 IMDG 合规包装，样品可快速寄送。': 'Индивидуальные рецептуры, OEM / ODM, заводские протоколы и упаковка по IMDG. Быстрая отправка образцов.',
       '告诉我目标市场、数量和牌号要求，我会回你 CIF 报价、包装方案与交期；常备 1200+ 品类，样品可快速寄送。': 'Сообщите рынок, объём и марку — пришлю цену CIF, схему упаковки и срок. Более 1200 позиций, быстрая отправка образцов.',
       'English · 中文 · WhatsApp 都可以直接沟通。': 'Работаем на русском, английском и в WhatsApp.',
       '报价响应': 'Ответ на запрос',
@@ -297,16 +306,18 @@ window.I18N = {
       '包装 / Packing': 'Упаковка',
       '定制 / Customization': 'Индивидуальный заказ',
       '交付 / Delivery': 'Поставка',
-      '定制化合物 · OEM / ODM': 'Индивидуальные компаунды · OEM / ODM',
       '响应 / Response': 'Ответ',
       'ISO 9001 · 14001 · OHSAS 18001 · 22000（Intertek 审核）': 'ISO 9001 · 14001 · OHSAS 18001 · 22000 (аудит Intertek)',
       '≤1h 报价响应 · 交易保障': 'Ответ ≤1 ч · Гарантия сделки',
-      '4 座工厂，10 万级无尘车间；PP / PE / ABS / PVC / PET 等十类原生树脂一站式供应，常备 1200+ 品类，出口 80+ 国家。':
-        '4 завода, чистая зона класса 100k; поставки десяти марок первичного полимера, более 1200 позиций, экспорт в 80+ стран.'
     },
 
     /* ---------------- العربية ---------------- */
     ar: {
+      '洛阳大志塑料（DAZI）全资子公司，4 座现代化工厂与 10 万级无尘车间；提供塑料原料一站式采购与技术咨询，常备 1200+ 品类，通过 ISO 体系认证，产品出口 80+ 国家。': 'شركة تابعة مملوكة بالكامل لشركة Luoyang Dazi Plastic Industry: 4 مصانع حديثة وغرفة نظيفة فئة 100,000. توريد متكامل للمواد الخام البلاستيكية واستشارات فنية، أكثر من 1200 صنف، جودة معتمدة وفق ISO، وتصدير إلى أكثر من 80 دولة.',
+      'PP（均聚/共聚）· PE（HDPE/LDPE/LLDPE）· PS（GPPS）· ABS（标准/阻燃）': 'PP (هومو/كوبوليمر) · PE (HDPE/LDPE/LLDPE) · PS (GPPS) · ABS (قياسي ومقاوم للهب)',
+      '定制配方 · OEM / ODM': 'تركيبة مخصصة · OEM / ODM',
+      '一站式原料采购与技术咨询，支持原厂检测报告与 IMDG 合规包装，样品可快速寄送。': 'توريد متكامل للمواد الخام واستشارات فنية، تقارير اختبار المصنع، تغليف متوافق مع IMDG وإرسال سريع للعينات.',
+      '归属': 'الملكية',
       '保存到通讯录': 'حفظ جهة الاتصال',
       '拨打电话': 'اتصال',
       '复制名片信息': 'نسخ بيانات البطاقة',
@@ -317,7 +328,6 @@ window.I18N = {
       '塑料品类': 'عدد الأصناف',
       '扫码保存联系人 · Scan to add': 'امسح الرمز لحفظ جهة الاتصال',
       '点右侧按钮一键复制；电话与邮箱填好后会自动出现拨号 / 发信入口。': 'اضغط الأيقونة للنسخ. تظهر أزرار الاتصال والبريد بعد إدخال البيانات.',
-      '支持定制配方、OEM / ODM、原厂检测报告与 IMDG 合规包装，样品可快速寄送。': 'تركيبات مخصصة، OEM / ODM، تقارير مصنع وتغليف مطابق لـ IMDG. إرسال سريع للعينات.',
       '告诉我目标市场、数量和牌号要求，我会回你 CIF 报价、包装方案与交期；常备 1200+ 品类，样品可快速寄送。': 'أخبرني بالسوق والكمية والدرجة، وسأرسل عرض سعر CIF وخطة التغليف ومدة التسليم. أكثر من 1200 صنف وعينات سريعة.',
       'English · 中文 · WhatsApp 都可以直接沟通。': 'نتواصل بالعربية والإنجليزية وواتساب.',
       '报价响应': 'الرد على العرض',
@@ -344,16 +354,18 @@ window.I18N = {
       '包装 / Packing': 'التعبئة',
       '定制 / Customization': 'التخصيص',
       '交付 / Delivery': 'التسليم',
-      '定制化合物 · OEM / ODM': 'مركبات مخصصة · OEM / ODM',
       '响应 / Response': 'الاستجابة',
       'ISO 9001 · 14001 · OHSAS 18001 · 22000（Intertek 审核）': 'ISO 9001 · 14001 · OHSAS 18001 · 22000 (بمراجعة Intertek)',
       '≤1h 报价响应 · 交易保障': 'رد خلال ساعة · ضمان التجارة',
-      '4 座工厂，10 万级无尘车间；PP / PE / ABS / PVC / PET 等十类原生树脂一站式供应，常备 1200+ 品类，出口 80+ 国家。':
-        '4 مصانع وغرفة نظيفة فئة 100k؛ توريد متكامل لعشرة أنواع من الراتنجات الأولية، أكثر من 1200 صنف، وتصدير إلى أكثر من 80 دولة.'
     },
 
     /* ---------------- 日本語 ---------------- */
     ja: {
+      '洛阳大志塑料（DAZI）全资子公司，4 座现代化工厂与 10 万级无尘车间；提供塑料原料一站式采购与技术咨询，常备 1200+ 品类，通过 ISO 体系认证，产品出口 80+ 国家。': '洛陽大志塑料（DAZI）の100%子会社。近代的な4工場とクラス10万クリーンルームを擁します。プラスチック原料のワンストップ調達と技術相談、1200以上の品目、ISO認証の品質、80か国以上への輸出に対応。',
+      'PP（均聚/共聚）· PE（HDPE/LDPE/LLDPE）· PS（GPPS）· ABS（标准/阻燃）': 'PP（ホモ／コポリマー）· PE（HDPE/LDPE/LLDPE）· PS（GPPS）· ABS（標準／難燃）',
+      '定制配方 · OEM / ODM': 'カスタム配合 · OEM / ODM',
+      '一站式原料采购与技术咨询，支持原厂检测报告与 IMDG 合规包装，样品可快速寄送。': '原料のワンストップ調達と技術相談、工場検査報告書、IMDG準拠包装、サンプルの迅速発送に対応。',
+      '归属': '資本',
       '保存到通讯录': '連絡先に保存',
       '拨打电话': '電話をかける',
       '复制名片信息': '名刺情報をコピー',
@@ -364,7 +376,6 @@ window.I18N = {
       '塑料品类': '品目数',
       '扫码保存联系人 · Scan to add': 'スキャンして連絡先に保存',
       '点右侧按钮一键复制；电话与邮箱填好后会自动出现拨号 / 发信入口。': 'アイコンをタップでコピー。電話・メールを入力すると発信／送信ボタンが表示されます。',
-      '支持定制配方、OEM / ODM、原厂检测报告与 IMDG 合规包装，样品可快速寄送。': 'カスタム配合、OEM / ODM、工場検査証明、IMDG 適合包装に対応。サンプルは速やかに発送します。',
       '告诉我目标市场、数量和牌号要求，我会回你 CIF 报价、包装方案与交期；常备 1200+ 品类，样品可快速寄送。': '市場・数量・グレードをお知らせください。CIF 価格、梱包案、納期をご返信します。1200 品目以上の在庫、サンプル即送。',
       'English · 中文 · WhatsApp 都可以直接沟通。': '日本語・英語・WhatsApp で対応します。',
       '报价响应': '見積回答',
@@ -391,16 +402,18 @@ window.I18N = {
       '包装 / Packing': '梱包',
       '定制 / Customization': 'カスタマイズ',
       '交付 / Delivery': '納品',
-      '定制化合物 · OEM / ODM': 'カスタムコンパウンド · OEM / ODM',
       '响应 / Response': '対応',
       'ISO 9001 · 14001 · OHSAS 18001 · 22000（Intertek 审核）': 'ISO 9001 · 14001 · OHSAS 18001 · 22000（Intertek 審査）',
       '≤1h 报价响应 · 交易保障': '見積回答 1 時間以内 · 取引保証',
-      '4 座工厂，10 万级无尘车间；PP / PE / ABS / PVC / PET 等十类原生树脂一站式供应，常备 1200+ 品类，出口 80+ 国家。':
-        '4 工場、クラス 10 万クリーンルーム。10 種類のバージンプラスチック原料を一括供給し、1200 品目以上を常備、80 か国以上へ輸出。'
     },
 
     /* ---------------- हिन्दी ---------------- */
     hi: {
+      '洛阳大志塑料（DAZI）全资子公司，4 座现代化工厂与 10 万级无尘车间；提供塑料原料一站式采购与技术咨询，常备 1200+ 品类，通过 ISO 体系认证，产品出口 80+ 国家。': 'Luoyang Dazi Plastic Industry की पूर्ण स्वामित्व वाली सहायक कंपनी: 4 आधुनिक संयंत्र और क्लास 100,000 क्लीनरूम। प्लास्टिक कच्चे माल की वन-स्टॉप खरीद और तकनीकी परामर्श, 1200+ आइटम, ISO-प्रमाणित गुणवत्ता और 80+ देशों को निर्यात।',
+      'PP（均聚/共聚）· PE（HDPE/LDPE/LLDPE）· PS（GPPS）· ABS（标准/阻燃）': 'PP (होमो/कोपॉलीमर) · PE (HDPE/LDPE/LLDPE) · PS (GPPS) · ABS (स्टैंडर्ड और फ्लेम-रेटार्डेंट)',
+      '定制配方 · OEM / ODM': 'कस्टम फॉर्मूलेशन · OEM / ODM',
+      '一站式原料采购与技术咨询，支持原厂检测报告与 IMDG 合规包装，样品可快速寄送。': 'कच्चे माल की वन-स्टॉप खरीद और तकनीकी परामर्श, मिल टेस्ट रिपोर्ट, IMDG-अनुरूप पैकिंग और तेज़ सैंपल डिस्पैच।',
+      '归属': 'स्वामित्व',
       '保存到通讯录': 'संपर्क सहेजें',
       '拨打电话': 'कॉल करें',
       '复制名片信息': 'कार्ड जानकारी कॉपी करें',
@@ -411,7 +424,6 @@ window.I18N = {
       '塑料品类': 'उत्पाद',
       '扫码保存联系人 · Scan to add': 'संपर्क सहेजने के लिए स्कैन करें',
       '点右侧按钮一键复制；电话与邮箱填好后会自动出现拨号 / 发信入口。': 'कॉपी करने के लिए आइकन दबाएँ। फ़ोन और ईमेल भरने पर कॉल व मेल बटन दिखेंगे।',
-      '支持定制配方、OEM / ODM、原厂检测报告与 IMDG 合规包装，样品可快速寄送。': 'कस्टम फ़ॉर्मूला, OEM / ODM, मिल टेस्ट रिपोर्ट और IMDG अनुरूप पैकिंग। नमूने जल्द भेजे जाते हैं।',
       '告诉我目标市场、数量和牌号要求，我会回你 CIF 报价、包装方案与交期；常备 1200+ 品类，样品可快速寄送。': 'अपना बाज़ार, मात्रा और ग्रेड बताएँ — मैं CIF कीमत, पैकिंग योजना और डिलीवरी समय भेजूँगा। 1200+ उत्पाद स्टॉक में, नमूने जल्द।',
       'English · 中文 · WhatsApp 都可以直接沟通。': 'हम हिन्दी, अंग्रेज़ी और WhatsApp पर उपलब्ध हैं।',
       '报价响应': 'कोटेशन उत्तर',
@@ -438,12 +450,9 @@ window.I18N = {
       '包装 / Packing': 'पैकेजिंग',
       '定制 / Customization': 'कस्टमाइज़ेशन',
       '交付 / Delivery': 'डिलीवरी',
-      '定制化合物 · OEM / ODM': 'कस्टम कंपाउंड · OEM / ODM',
       '响应 / Response': 'प्रतिक्रिया',
       'ISO 9001 · 14001 · OHSAS 18001 · 22000（Intertek 审核）': 'ISO 9001 · 14001 · OHSAS 18001 · 22000 (Intertek ऑडिट)',
       '≤1h 报价响应 · 交易保障': 'कोटेशन उत्तर ≤1 घंटे · ट्रेड गारंटी',
-      '4 座工厂，10 万级无尘车间；PP / PE / ABS / PVC / PET 等十类原生树脂一站式供应，常备 1200+ 品类，出口 80+ 国家。':
-        '4 प्लांट, क्लास 100k क्लीनरूम; दस प्रकार के वर्जिन रेज़िन की वन-स्टॉप आपूर्ति, 1200+ उत्पाद, 80+ देशों में निर्यात।'
     }
   }
 };
