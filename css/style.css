@@ -593,6 +593,7 @@ a { color: inherit; }
 /* ============================ 面板 ============================ */
 .grid {
   display: grid;
+  align-items: start;
   gap: 13px;
   margin-top: 16px;
 }

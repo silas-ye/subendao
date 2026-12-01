@@ -1,12 +1,12 @@
 window.CARD = {
   "meta": {
-    "version": "1.0.3",
+    "version": "1.0.4",
     "updatedAt": "2026-12-01",
     "themeColor": "#0E0D0B"
   },
   "person": {
     "title": "International Sales · Plastic Raw Materials",
-    "role": "PP · PE · PS · ABS · PP Jumbo Bag",
+    "role": "PP · PE · PS · ABS",
     "company": "Henan Plasroot New Materials Co., Ltd.",
     "companyShort": "SUBENDAO",
     "department": "International Sales",
@@ -37,11 +37,6 @@ window.CARD = {
       "icon": "globe",
       "label": "主营 / Main Lines",
       "value": "PP · PE · ABS · PVC · PET · PC · POM · EVA · SBS · POE"
-    },
-    {
-      "icon": "box",
-      "label": "包装 / Packing",
-      "value": "吨袋 · PP 集装袋"
     },
     {
       "icon": "check",
@@ -79,7 +74,7 @@ window.CARD = {
     },
     {
       "k": "车间",
-      "v": "Class 100k cleanroom (PP jumbo bags)"
+      "v": "Class 100k cleanroom"
     },
     {
       "k": "认证",
@@ -107,7 +102,6 @@ window.CARD = {
     "EVA",
     "SBS",
     "POE",
-    "Jumbo Bag",
     "Custom Compound"
   ],
   "quote": {

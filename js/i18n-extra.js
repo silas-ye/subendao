@@ -97,16 +97,16 @@
       hi: '301–500 कर्मचारी · इन-हाउस R&D · 5–10 QA/QC'
     },
     {
-      en: 'Class 100k cleanroom (PP jumbo bags)',
-      zh: '10 万级无尘车间（PP 集装袋）',
-      es: 'Sala limpia clase 100k (big bags de PP)',
-      fr: 'Salle blanche classe 100k (big bags PP)',
-      de: 'Reinraum Klasse 100k (PP Big Bags)',
-      pt: 'Sala limpa classe 100k (big bags de PP)',
-      ru: 'Чистая зона класса 100k (биг-бэги PP)',
-      ar: 'غرفة نظيفة فئة 100k (أكياس PP)',
-      ja: 'クラス 10 万クリーンルーム（PP フレコン）',
-      hi: 'क्लास 100k क्लीनरूम (PP जंबो बैग)'
+      en: 'Class 100k cleanroom',
+      zh: '10 万级无尘车间',
+      es: 'Sala limpia clase 100k',
+      fr: 'Salle blanche classe 100k',
+      de: 'Reinraum Klasse 100k',
+      pt: 'Sala limpa classe 100k',
+      ru: 'Чистая зона класса 100k',
+      ar: 'غرفة نظيفة فئة 100k',
+      ja: 'クラス 10 万クリーンルーム',
+      hi: 'क्लास 100k क्लीनरूम'
     },
     {
       en: 'Since 2014 · 10+ years polymer export',
@@ -179,18 +179,6 @@
       ar: 'ضمان التجارة',
       ja: '取引保証',
       hi: 'ट्रेड गारंटी'
-    },
-    {
-      en: 'Jumbo Bag',
-      zh: '吨袋',
-      es: 'Big Bag',
-      fr: 'Grand sac',
-      de: 'Big Bag',
-      pt: 'Big Bag',
-      ru: 'Биг-бэг',
-      ar: 'أكياس جامبو',
-      ja: 'フレコン',
-      hi: 'जंबो बैग'
     },
     {
       en: 'Custom Compound',

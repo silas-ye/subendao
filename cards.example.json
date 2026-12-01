@@ -7,7 +7,7 @@
   "defaults": {
     "person": {
       "title": "International Sales · Plastic Raw Materials",
-      "role": "PP · PE · PS · ABS · PP Jumbo Bag",
+      "role": "PP · PE · PS · ABS",
       "company": "Henan Plasroot New Materials Co., Ltd.",
       "companyShort": "PLASROOT",
       "department": "International Sales",
@@ -70,7 +70,7 @@
       },
       {
         "k": "车间",
-        "v": "Class 100k cleanroom (PP jumbo bags)"
+        "v": "Class 100k cleanroom"
       },
       {
         "k": "认证",
