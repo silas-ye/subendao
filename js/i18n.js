@@ -25,6 +25,10 @@ window.I18N = {
   dict: {
     /* ---------------- English ---------------- */
     en: {
+      '品类 / Range': 'Range',
+      'PS · PVC · PET · PC · POM · EVA · SBS · POE': 'PS · PVC · PET · PC · POM · EVA · SBS · POE',
+      '服务 / Service': 'Service',
+      '一站式采购 · 技术咨询 · 样品寄送 · 专业支持': 'One-stop sourcing · Technical consulting · Samples · Support',
       '河南塑本道是洛阳大资塑业公司的全资子公司，拥有四座现代化工厂。我们提供一站式塑料原材料采购和技术咨询服务，供应超过 1200 种塑料制品，持有 ISO 及其他官方认证；产品远销全球 80 多个国家，并提供可靠的专业支持。': 'Henan Plasroot New Materials Co., Ltd. is a wholly-owned subsidiary of Luoyang Dazi Plastic Industry and runs four modern plants. We provide one-stop plastic raw-material procurement and technical consulting, supply more than 1,200 plastic items, hold ISO and other official certifications, and export to over 80 countries worldwide with reliable professional support.',
       'PP（均聚/共聚）· PE（HDPE/LDPE/LLDPE）· PS（GPPS）· ABS（标准/阻燃）': 'PP (homo/copolymer) · PE (HDPE/LDPE/LLDPE) · PS (GPPS) · ABS (standard & flame-retardant)',
       '定制配方 · OEM / ODM': 'Custom formulation · OEM / ODM',
@@ -73,6 +77,10 @@ window.I18N = {
 
     /* ---------------- Español ---------------- */
     es: {
+      '品类 / Range': 'Gama',
+      'PS · PVC · PET · PC · POM · EVA · SBS · POE': 'PS · PVC · PET · PC · POM · EVA · SBS · POE',
+      '服务 / Service': 'Servicio',
+      '一站式采购 · 技术咨询 · 样品寄送 · 专业支持': 'Compra integral · Asesoría técnica · Muestras · Soporte',
       '河南塑本道是洛阳大资塑业公司的全资子公司，拥有四座现代化工厂。我们提供一站式塑料原材料采购和技术咨询服务，供应超过 1200 种塑料制品，持有 ISO 及其他官方认证；产品远销全球 80 多个国家，并提供可靠的专业支持。': 'Henan Plasroot New Materials Co., Ltd. es filial 100 % de Luoyang Dazi Plastic Industry y opera cuatro plantas modernas. Ofrecemos compra integral de materias primas plásticas y asesoría técnica, más de 1.200 artículos, certificaciones ISO y otras oficiales, y exportamos a más de 80 países con un soporte profesional fiable.',
       'PP（均聚/共聚）· PE（HDPE/LDPE/LLDPE）· PS（GPPS）· ABS（标准/阻燃）': 'PP (homo/copolímero) · PE (HDPE/LDPE/LLDPE) · PS (GPPS) · ABS (estándar y retardante de llama)',
       '定制配方 · OEM / ODM': 'Formulación a medida · OEM / ODM',
@@ -121,6 +129,10 @@ window.I18N = {
 
     /* ---------------- Français ---------------- */
     fr: {
+      '品类 / Range': 'Gamme',
+      'PS · PVC · PET · PC · POM · EVA · SBS · POE': 'PS · PVC · PET · PC · POM · EVA · SBS · POE',
+      '服务 / Service': 'Service',
+      '一站式采购 · 技术咨询 · 样品寄送 · 专业支持': 'Achat intégré · Conseil technique · Échantillons · Support',
       '河南塑本道是洛阳大资塑业公司的全资子公司，拥有四座现代化工厂。我们提供一站式塑料原材料采购和技术咨询服务，供应超过 1200 种塑料制品，持有 ISO 及其他官方认证；产品远销全球 80 多个国家，并提供可靠的专业支持。': 'Henan Plasroot New Materials Co., Ltd. est une filiale à 100 % de Luoyang Dazi Plastic Industry et exploite quatre usines modernes. Nous assurons l’achat intégré de matières premières plastiques et le conseil technique, plus de 1 200 références, des certifications ISO et officielles, et exportons vers plus de 80 pays avec un support professionnel fiable.',
       'PP（均聚/共聚）· PE（HDPE/LDPE/LLDPE）· PS（GPPS）· ABS（标准/阻燃）': 'PP (homo/copolymère) · PE (HDPE/LDPE/LLDPE) · PS (GPPS) · ABS (standard et ignifuge)',
       '定制配方 · OEM / ODM': 'Formulation sur mesure · OEM / ODM',
@@ -169,6 +181,10 @@ window.I18N = {
 
     /* ---------------- Deutsch ---------------- */
     de: {
+      '品类 / Range': 'Sortiment',
+      'PS · PVC · PET · PC · POM · EVA · SBS · POE': 'PS · PVC · PET · PC · POM · EVA · SBS · POE',
+      '服务 / Service': 'Service',
+      '一站式采购 · 技术咨询 · 样品寄送 · 专业支持': 'Komplettbeschaffung · Technische Beratung · Muster · Support',
       '河南塑本道是洛阳大资塑业公司的全资子公司，拥有四座现代化工厂。我们提供一站式塑料原材料采购和技术咨询服务，供应超过 1200 种塑料制品，持有 ISO 及其他官方认证；产品远销全球 80 多个国家，并提供可靠的专业支持。': 'Henan Plasroot New Materials Co., Ltd. ist eine 100 %-Tochter von Luoyang Dazi Plastic Industry und betreibt vier moderne Werke. Wir bieten Komplettbeschaffung von Kunststoffrohstoffen und technische Beratung, über 1.200 Artikel, ISO- und weitere offizielle Zertifizierungen sowie Export in über 80 Länder mit verlässlichem Service.',
       'PP（均聚/共聚）· PE（HDPE/LDPE/LLDPE）· PS（GPPS）· ABS（标准/阻燃）': 'PP (Homo/Copolymer) · PE (HDPE/LDPE/LLDPE) · PS (GPPS) · ABS (Standard und flammhemmend)',
       '定制配方 · OEM / ODM': 'Individuelle Rezeptur · OEM / ODM',
@@ -217,6 +233,10 @@ window.I18N = {
 
     /* ---------------- Português ---------------- */
     pt: {
+      '品类 / Range': 'Linha',
+      'PS · PVC · PET · PC · POM · EVA · SBS · POE': 'PS · PVC · PET · PC · POM · EVA · SBS · POE',
+      '服务 / Service': 'Serviço',
+      '一站式采购 · 技术咨询 · 样品寄送 · 专业支持': 'Compra integrada · Consultoria técnica · Amostras · Suporte',
       '河南塑本道是洛阳大资塑业公司的全资子公司，拥有四座现代化工厂。我们提供一站式塑料原材料采购和技术咨询服务，供应超过 1200 种塑料制品，持有 ISO 及其他官方认证；产品远销全球 80 多个国家，并提供可靠的专业支持。': 'A Henan Plasroot New Materials Co., Ltd. é subsidiária integral da Luoyang Dazi Plastic Industry e opera quatro fábricas modernas. Oferecemos compra integrada de matérias-primas plásticas e consultoria técnica, mais de 1.200 itens, certificações ISO e oficiais, e exportamos para mais de 80 países com suporte profissional confiável.',
       'PP（均聚/共聚）· PE（HDPE/LDPE/LLDPE）· PS（GPPS）· ABS（标准/阻燃）': 'PP (homo/copolímero) · PE (HDPE/LDPE/LLDPE) · PS (GPPS) · ABS (padrão e antichama)',
       '定制配方 · OEM / ODM': 'Formulação sob medida · OEM / ODM',
@@ -265,6 +285,10 @@ window.I18N = {
 
     /* ---------------- Русский ---------------- */
     ru: {
+      '品类 / Range': 'Ассортимент',
+      'PS · PVC · PET · PC · POM · EVA · SBS · POE': 'PS · PVC · PET · PC · POM · EVA · SBS · POE',
+      '服务 / Service': 'Сервис',
+      '一站式采购 · 技术咨询 · 样品寄送 · 专业支持': 'Комплексные закупки · Консалтинг · Образцы · Поддержка',
       '河南塑本道是洛阳大资塑业公司的全资子公司，拥有四座现代化工厂。我们提供一站式塑料原材料采购和技术咨询服务，供应超过 1200 种塑料制品，持有 ISO 及其他官方认证；产品远销全球 80 多个国家，并提供可靠的专业支持。': 'Henan Plasroot New Materials Co., Ltd. — 100 % дочерняя компания Luoyang Dazi Plastic Industry, располагающая четырьмя современными заводами. Мы обеспечиваем комплексные закупки полимерного сырья и технический консалтинг, поставляем более 1200 позиций, имеем сертификаты ISO и других органов и экспортируем более чем в 80 стран с надёжной поддержкой.',
       'PP（均聚/共聚）· PE（HDPE/LDPE/LLDPE）· PS（GPPS）· ABS（标准/阻燃）': 'PP (гомо/сополимер) · PE (HDPE/LDPE/LLDPE) · PS (GPPS) · ABS (стандарт и огнестойкий)',
       '定制配方 · OEM / ODM': 'Индивидуальная рецептура · OEM / ODM',
@@ -313,6 +337,10 @@ window.I18N = {
 
     /* ---------------- العربية ---------------- */
     ar: {
+      '品类 / Range': 'التشكيلة',
+      'PS · PVC · PET · PC · POM · EVA · SBS · POE': 'PS · PVC · PET · PC · POM · EVA · SBS · POE',
+      '服务 / Service': 'الخدمة',
+      '一站式采购 · 技术咨询 · 样品寄送 · 专业支持': 'توريد متكامل · استشارات فنية · عينات · دعم',
       '河南塑本道是洛阳大资塑业公司的全资子公司，拥有四座现代化工厂。我们提供一站式塑料原材料采购和技术咨询服务，供应超过 1200 种塑料制品，持有 ISO 及其他官方认证；产品远销全球 80 多个国家，并提供可靠的专业支持。': 'Henan Plasroot New Materials Co., Ltd. شركة تابعة مملوكة بالكامل لشركة Luoyang Dazi Plastic Industry وتدير أربعة مصانع حديثة. نوفر توريداً متكاملاً للمواد الخام البلاستيكية واستشارات فنية، وأكثر من 1200 صنف، وشهادات ISO وغيرها من الشهادات الرسمية، ونصدر إلى أكثر من 80 دولة مع دعم مهني موثوق.',
       'PP（均聚/共聚）· PE（HDPE/LDPE/LLDPE）· PS（GPPS）· ABS（标准/阻燃）': 'PP (هومو/كوبوليمر) · PE (HDPE/LDPE/LLDPE) · PS (GPPS) · ABS (قياسي ومقاوم للهب)',
       '定制配方 · OEM / ODM': 'تركيبة مخصصة · OEM / ODM',
@@ -361,6 +389,10 @@ window.I18N = {
 
     /* ---------------- 日本語 ---------------- */
     ja: {
+      '品类 / Range': '品揃え',
+      'PS · PVC · PET · PC · POM · EVA · SBS · POE': 'PS · PVC · PET · PC · POM · EVA · SBS · POE',
+      '服务 / Service': 'サービス',
+      '一站式采购 · 技术咨询 · 样品寄送 · 专业支持': 'ワンストップ調達 · 技術相談 · サンプル · サポート',
       '河南塑本道是洛阳大资塑业公司的全资子公司，拥有四座现代化工厂。我们提供一站式塑料原材料采购和技术咨询服务，供应超过 1200 种塑料制品，持有 ISO 及其他官方认证；产品远销全球 80 多个国家，并提供可靠的专业支持。': 'Henan Plasroot New Materials Co., Ltd. は洛陽大資塑業の100%子会社で、近代的な4工場を運営しています。プラスチック原料のワンストップ調達と技術相談、1200品目以上の供給、ISO等の公的認証を有し、80か国以上へ輸出、信頼できる専門サポートを提供します。',
       'PP（均聚/共聚）· PE（HDPE/LDPE/LLDPE）· PS（GPPS）· ABS（标准/阻燃）': 'PP（ホモ／コポリマー）· PE（HDPE/LDPE/LLDPE）· PS（GPPS）· ABS（標準／難燃）',
       '定制配方 · OEM / ODM': 'カスタム配合 · OEM / ODM',
@@ -409,6 +441,10 @@ window.I18N = {
 
     /* ---------------- हिन्दी ---------------- */
     hi: {
+      '品类 / Range': 'रेंज',
+      'PS · PVC · PET · PC · POM · EVA · SBS · POE': 'PS · PVC · PET · PC · POM · EVA · SBS · POE',
+      '服务 / Service': 'सेवा',
+      '一站式采购 · 技术咨询 · 样品寄送 · 专业支持': 'वन-स्टॉप खरीद · परामर्श · सैंपल · सहायता',
       '河南塑本道是洛阳大资塑业公司的全资子公司，拥有四座现代化工厂。我们提供一站式塑料原材料采购和技术咨询服务，供应超过 1200 种塑料制品，持有 ISO 及其他官方认证；产品远销全球 80 多个国家，并提供可靠的专业支持。': 'Henan Plasroot New Materials Co., Ltd., Luoyang Dazi Plastic Industry की पूर्ण स्वामित्व वाली सहायक कंपनी है और चार आधुनिक संयंत्र चलाती है। हम प्लास्टिक कच्चे माल की वन-स्टॉप खरीद और तकनीकी परामर्श देते हैं, 1200+ आइटम आपूर्ति करते हैं, ISO व अन्य आधिकारिक प्रमाणन रखते हैं, और 80+ देशों को विश्वसनीय पेशेवर सहायता के साथ निर्यात करते हैं।',
       'PP（均聚/共聚）· PE（HDPE/LDPE/LLDPE）· PS（GPPS）· ABS（标准/阻燃）': 'PP (होमो/कोपॉलीमर) · PE (HDPE/LDPE/LLDPE) · PS (GPPS) · ABS (स्टैंडर्ड और फ्लेम-रेटार्डेंट)',
       '定制配方 · OEM / ODM': 'कस्टम फॉर्मूलेशन · OEM / ODM',

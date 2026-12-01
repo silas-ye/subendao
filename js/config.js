@@ -1,6 +1,6 @@
 window.CARD = {
   "meta": {
-    "version": "1.0.11",
+    "version": "1.0.12",
     "updatedAt": "2026-12-01",
     "themeColor": "#0A0A0B"
   },
@@ -47,6 +47,16 @@ window.CARD = {
       "icon": "truck",
       "label": "交付 / Delivery",
       "value": "T/T · L/C · Escrow · FOB / CIF / EXW"
+    },
+    {
+      "icon": "box",
+      "label": "品类 / Range",
+      "value": "PS · PVC · PET · PC · POM · EVA · SBS · POE"
+    },
+    {
+      "icon": "chat",
+      "label": "服务 / Service",
+      "value": "一站式采购 · 技术咨询 · 样品寄送 · 专业支持"
     }
   ],
   "stats": [
