@@ -25,6 +25,9 @@ window.I18N = {
   dict: {
     /* ---------------- English ---------------- */
     en: {
+      '电子名片': 'Business card',
+      '待补充，暂无可复制内容': 'To be added — nothing to copy yet',
+      '复制 ': 'Copy ',
       '品类 / Range': 'Range',
       'PS · PVC · PET · PC · POM · EVA · SBS · POE': 'PS · PVC · PET · PC · POM · EVA · SBS · POE',
       '服务 / Service': 'Service',
@@ -77,6 +80,9 @@ window.I18N = {
 
     /* ---------------- Español ---------------- */
     es: {
+      '电子名片': 'Tarjeta de visita',
+      '待补充，暂无可复制内容': 'Pendiente: aún no hay nada que copiar',
+      '复制 ': 'Copiar ',
       '品类 / Range': 'Gama',
       'PS · PVC · PET · PC · POM · EVA · SBS · POE': 'PS · PVC · PET · PC · POM · EVA · SBS · POE',
       '服务 / Service': 'Servicio',
@@ -129,6 +135,9 @@ window.I18N = {
 
     /* ---------------- Français ---------------- */
     fr: {
+      '电子名片': 'Carte de visite',
+      '待补充，暂无可复制内容': 'À compléter : rien à copier pour l’instant',
+      '复制 ': 'Copier ',
       '品类 / Range': 'Gamme',
       'PS · PVC · PET · PC · POM · EVA · SBS · POE': 'PS · PVC · PET · PC · POM · EVA · SBS · POE',
       '服务 / Service': 'Service',
@@ -181,6 +190,9 @@ window.I18N = {
 
     /* ---------------- Deutsch ---------------- */
     de: {
+      '电子名片': 'Visitenkarte',
+      '待补充，暂无可复制内容': 'Noch offen — noch nichts zu kopieren',
+      '复制 ': 'Kopieren: ',
       '品类 / Range': 'Sortiment',
       'PS · PVC · PET · PC · POM · EVA · SBS · POE': 'PS · PVC · PET · PC · POM · EVA · SBS · POE',
       '服务 / Service': 'Service',
@@ -233,6 +245,9 @@ window.I18N = {
 
     /* ---------------- Português ---------------- */
     pt: {
+      '电子名片': 'Cartão de visita',
+      '待补充，暂无可复制内容': 'Pendente — ainda sem conteúdo para copiar',
+      '复制 ': 'Copiar ',
       '品类 / Range': 'Linha',
       'PS · PVC · PET · PC · POM · EVA · SBS · POE': 'PS · PVC · PET · PC · POM · EVA · SBS · POE',
       '服务 / Service': 'Serviço',
@@ -285,6 +300,9 @@ window.I18N = {
 
     /* ---------------- Русский ---------------- */
     ru: {
+      '电子名片': 'Визитная карточка',
+      '待补充，暂无可复制内容': 'Уточняется — пока нечего копировать',
+      '复制 ': 'Копировать: ',
       '品类 / Range': 'Ассортимент',
       'PS · PVC · PET · PC · POM · EVA · SBS · POE': 'PS · PVC · PET · PC · POM · EVA · SBS · POE',
       '服务 / Service': 'Сервис',
@@ -337,6 +355,9 @@ window.I18N = {
 
     /* ---------------- العربية ---------------- */
     ar: {
+      '电子名片': 'بطاقة عمل',
+      '待补充，暂无可复制内容': 'سيُضاف لاحقًا — لا يوجد ما يُنسخ بعد',
+      '复制 ': 'نسخ ',
       '品类 / Range': 'التشكيلة',
       'PS · PVC · PET · PC · POM · EVA · SBS · POE': 'PS · PVC · PET · PC · POM · EVA · SBS · POE',
       '服务 / Service': 'الخدمة',
@@ -389,6 +410,9 @@ window.I18N = {
 
     /* ---------------- 日本語 ---------------- */
     ja: {
+      '电子名片': '名刺',
+      '待补充，暂无可复制内容': '未記入のためコピーできません',
+      '复制 ': 'コピー: ',
       '品类 / Range': '品揃え',
       'PS · PVC · PET · PC · POM · EVA · SBS · POE': 'PS · PVC · PET · PC · POM · EVA · SBS · POE',
       '服务 / Service': 'サービス',
@@ -441,6 +465,9 @@ window.I18N = {
 
     /* ---------------- हिन्दी ---------------- */
     hi: {
+      '电子名片': 'विज़िटिंग कार्ड',
+      '待补充，暂无可复制内容': 'अभी अपूर्ण — कॉपी करने के लिए कुछ नहीं',
+      '复制 ': 'कॉपी करें: ',
       '品类 / Range': 'रेंज',
       'PS · PVC · PET · PC · POM · EVA · SBS · POE': 'PS · PVC · PET · PC · POM · EVA · SBS · POE',
       '服务 / Service': 'सेवा',

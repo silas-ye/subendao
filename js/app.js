@@ -626,6 +626,26 @@
   }
 
   /* 以「中文原文」为 key 逐节点替换；原始文本存在 WeakMap 里，来回切换不会串味 */
+  /* 标题与无障碍标签不在文本节点里，语言切换后需要单独更新 */
+  function localizeMeta(base, extra) {
+    function t(str) { return extra[str] || base[str] || str; }
+    var nameEl = document.getElementById('personName');
+    var name = nameEl ? nameEl.textContent.trim() : '';
+    var company = (window.CARD && CARD.person && CARD.person.company) || '';
+    var suffix = t('电子名片');
+    document.title = (name || suffix) + (company ? ' — ' + company : '') + ' ' + suffix;
+
+    var todoMsg = t('待补充，暂无可复制内容');
+    var copyPrefix = t('复制 ');
+    Array.prototype.forEach.call(document.querySelectorAll('.qcard__copy'), function (btn) {
+      var card = btn.closest('.qcard');
+      var labelEl = card ? card.querySelector('.qcard__label') : null;
+      var msg = btn.disabled ? todoMsg : copyPrefix + (labelEl ? labelEl.textContent.trim() : '');
+      btn.title = msg;
+      btn.setAttribute('aria-label', msg);
+    });
+  }
+
   function applyLang(code) {
     var base = (window.I18N && window.I18N.dict[code]) || {};
     var extra = (window.I18N && window.I18N.extra && window.I18N.extra[code]) || {};
@@ -638,6 +658,7 @@
     });
     document.documentElement.lang = code;
     document.documentElement.dir = (window.I18N && window.I18N.rtl.indexOf(code) >= 0) ? 'rtl' : 'ltr';
+    localizeMeta(base, extra);
   }
 
   function initLang() {
