@@ -27,9 +27,9 @@
 }
 
 :root {
-  --ink: #0b0a09;
-  --ink-2: #14120f;
-  --ink-3: #1c1916;
+  --ink: #0a0a0b;
+  --ink-2: #1a1a1c;
+  --ink-3: #232326;
   --paper: #f2eee6;
   --paper-dim: rgba(242, 238, 230, 0.44);
   --orange: #ff5a1f;
@@ -59,8 +59,8 @@ body {
   font-size: 14px;
   line-height: 1.5;
   background:
-    radial-gradient(920px 520px at 82% -12%, rgba(255, 90, 31, 0.22), transparent 62%),
-    radial-gradient(680px 460px at -6% 14%, rgba(255, 122, 69, 0.09), transparent 58%),
+    radial-gradient(920px 520px at 82% -12%, rgba(255, 90, 31, 0.18), transparent 62%),
+    radial-gradient(680px 460px at -6% 14%, rgba(255, 122, 69, 0.06), transparent 58%),
     var(--ink);
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
@@ -202,7 +202,7 @@ a { color: inherit; }
   border: 1px solid rgba(242, 238, 230, 0.13);
   border-radius: 22px;
   background:
-    linear-gradient(158deg, rgba(40, 33, 25, 0.96), rgba(14, 13, 11, 0.98) 62%),
+    linear-gradient(158deg, rgba(32, 32, 35, 0.96), rgba(10, 10, 11, 0.98) 62%),
     var(--ink-2);
   box-shadow: var(--shadow-card);
   overflow: hidden;
@@ -604,7 +604,7 @@ a { color: inherit; }
   padding: 19px 18px;
   border: 1px solid var(--line);
   border-radius: var(--radius);
-  background: linear-gradient(180deg, rgba(30, 27, 22, 0.62), rgba(16, 15, 13, 0.62));
+  background: linear-gradient(180deg, rgba(38, 38, 41, 0.62), rgba(15, 15, 17, 0.62));
   animation: rise 0.65s cubic-bezier(0.16, 0.84, 0.34, 1) both;
   animation-delay: 0.06s;
 }
@@ -1391,47 +1391,3 @@ a { color: inherit; }
 
 .row__value,
 .qcard__value { unicode-bidi: plaintext; }
-
-/* =========================================================================
- * 可选配色：通过 ?theme=c / ?theme=d 或 <html data-theme> 切换
- * 只覆盖底色与卡片渐变，文字、橙色强调、间距一律不动
- * ========================================================================= */
-html[data-theme='c'] {
-  --ink: #0a0a0b;
-  --ink-2: #1a1a1c;
-  --ink-3: #232326;
-}
-html[data-theme='c'] body {
-  background:
-    radial-gradient(920px 520px at 82% -12%, rgba(255, 90, 31, 0.18), transparent 62%),
-    radial-gradient(680px 460px at -6% 14%, rgba(255, 122, 69, 0.06), transparent 58%),
-    #0a0a0b;
-}
-html[data-theme='c'] .card {
-  background:
-    linear-gradient(158deg, rgba(32, 32, 35, 0.96), rgba(10, 10, 11, 0.98) 62%),
-    #1a1a1c;
-}
-html[data-theme='c'] .panel {
-  background: linear-gradient(180deg, rgba(38, 38, 41, 0.62), rgba(15, 15, 17, 0.62));
-}
-
-html[data-theme='d'] {
-  --ink: #120708;
-  --ink-2: #241012;
-  --ink-3: #2f1518;
-}
-html[data-theme='d'] body {
-  background:
-    radial-gradient(920px 520px at 82% -12%, rgba(255, 90, 31, 0.20), transparent 62%),
-    radial-gradient(680px 460px at -6% 14%, rgba(198, 60, 74, 0.10), transparent 58%),
-    #120708;
-}
-html[data-theme='d'] .card {
-  background:
-    linear-gradient(158deg, rgba(46, 19, 22, 0.96), rgba(14, 6, 7, 0.98) 62%),
-    #241012;
-}
-html[data-theme='d'] .panel {
-  background: linear-gradient(180deg, rgba(52, 22, 26, 0.62), rgba(20, 9, 11, 0.62));
-}
