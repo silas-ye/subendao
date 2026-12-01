@@ -25,7 +25,7 @@ window.I18N = {
   dict: {
     /* ---------------- English ---------------- */
     en: {
-      '河南塑本道是洛阳大资塑业公司的全资子公司，拥有四座现代化工厂。我们提供一站式塑料原材料采购和技术咨询服务，供应超过 1200 种塑料制品，持有 ISO 及其他官方认证；产品远销全球 80 多个国家，并提供可靠的专业支持。': 'Henan Subendao is a wholly-owned subsidiary of Luoyang Dazi Plastic Industry and runs four modern plants. We provide one-stop plastic raw-material procurement and technical consulting, supply more than 1,200 plastic items, hold ISO and other official certifications, and export to over 80 countries worldwide with reliable professional support.',
+      '河南塑本道是洛阳大资塑业公司的全资子公司，拥有四座现代化工厂。我们提供一站式塑料原材料采购和技术咨询服务，供应超过 1200 种塑料制品，持有 ISO 及其他官方认证；产品远销全球 80 多个国家，并提供可靠的专业支持。': 'Henan Plasroot New Materials Co., Ltd. is a wholly-owned subsidiary of Luoyang Dazi Plastic Industry and runs four modern plants. We provide one-stop plastic raw-material procurement and technical consulting, supply more than 1,200 plastic items, hold ISO and other official certifications, and export to over 80 countries worldwide with reliable professional support.',
       'PP（均聚/共聚）· PE（HDPE/LDPE/LLDPE）· PS（GPPS）· ABS（标准/阻燃）': 'PP (homo/copolymer) · PE (HDPE/LDPE/LLDPE) · PS (GPPS) · ABS (standard & flame-retardant)',
       '定制配方 · OEM / ODM': 'Custom formulation · OEM / ODM',
       '一站式原料采购与技术咨询，支持原厂检测报告与 IMDG 合规包装，样品可快速寄送。': 'One-stop raw-material procurement and technical consulting, mill test reports, IMDG-compliant packing and fast sample dispatch.',
@@ -73,7 +73,7 @@ window.I18N = {
 
     /* ---------------- Español ---------------- */
     es: {
-      '河南塑本道是洛阳大资塑业公司的全资子公司，拥有四座现代化工厂。我们提供一站式塑料原材料采购和技术咨询服务，供应超过 1200 种塑料制品，持有 ISO 及其他官方认证；产品远销全球 80 多个国家，并提供可靠的专业支持。': 'Henan Subendao es filial 100 % de Luoyang Dazi Plastic Industry y opera cuatro plantas modernas. Ofrecemos compra integral de materias primas plásticas y asesoría técnica, más de 1.200 artículos, certificaciones ISO y otras oficiales, y exportamos a más de 80 países con un soporte profesional fiable.',
+      '河南塑本道是洛阳大资塑业公司的全资子公司，拥有四座现代化工厂。我们提供一站式塑料原材料采购和技术咨询服务，供应超过 1200 种塑料制品，持有 ISO 及其他官方认证；产品远销全球 80 多个国家，并提供可靠的专业支持。': 'Henan Plasroot New Materials Co., Ltd. es filial 100 % de Luoyang Dazi Plastic Industry y opera cuatro plantas modernas. Ofrecemos compra integral de materias primas plásticas y asesoría técnica, más de 1.200 artículos, certificaciones ISO y otras oficiales, y exportamos a más de 80 países con un soporte profesional fiable.',
       'PP（均聚/共聚）· PE（HDPE/LDPE/LLDPE）· PS（GPPS）· ABS（标准/阻燃）': 'PP (homo/copolímero) · PE (HDPE/LDPE/LLDPE) · PS (GPPS) · ABS (estándar y retardante de llama)',
       '定制配方 · OEM / ODM': 'Formulación a medida · OEM / ODM',
       '一站式原料采购与技术咨询，支持原厂检测报告与 IMDG 合规包装，样品可快速寄送。': 'Compra integral de materias primas y asesoría técnica, informes de ensayo de fábrica, embalaje conforme a IMDG y envío rápido de muestras.',
@@ -121,7 +121,7 @@ window.I18N = {
 
     /* ---------------- Français ---------------- */
     fr: {
-      '河南塑本道是洛阳大资塑业公司的全资子公司，拥有四座现代化工厂。我们提供一站式塑料原材料采购和技术咨询服务，供应超过 1200 种塑料制品，持有 ISO 及其他官方认证；产品远销全球 80 多个国家，并提供可靠的专业支持。': 'Henan Subendao est une filiale à 100 % de Luoyang Dazi Plastic Industry et exploite quatre usines modernes. Nous assurons l’achat intégré de matières premières plastiques et le conseil technique, plus de 1 200 références, des certifications ISO et officielles, et exportons vers plus de 80 pays avec un support professionnel fiable.',
+      '河南塑本道是洛阳大资塑业公司的全资子公司，拥有四座现代化工厂。我们提供一站式塑料原材料采购和技术咨询服务，供应超过 1200 种塑料制品，持有 ISO 及其他官方认证；产品远销全球 80 多个国家，并提供可靠的专业支持。': 'Henan Plasroot New Materials Co., Ltd. est une filiale à 100 % de Luoyang Dazi Plastic Industry et exploite quatre usines modernes. Nous assurons l’achat intégré de matières premières plastiques et le conseil technique, plus de 1 200 références, des certifications ISO et officielles, et exportons vers plus de 80 pays avec un support professionnel fiable.',
       'PP（均聚/共聚）· PE（HDPE/LDPE/LLDPE）· PS（GPPS）· ABS（标准/阻燃）': 'PP (homo/copolymère) · PE (HDPE/LDPE/LLDPE) · PS (GPPS) · ABS (standard et ignifuge)',
       '定制配方 · OEM / ODM': 'Formulation sur mesure · OEM / ODM',
       '一站式原料采购与技术咨询，支持原厂检测报告与 IMDG 合规包装，样品可快速寄送。': 'Achat intégré de matières premières et conseil technique, rapports d’essais usine, emballage conforme IMDG et envoi rapide d’échantillons.',
@@ -169,7 +169,7 @@ window.I18N = {
 
     /* ---------------- Deutsch ---------------- */
     de: {
-      '河南塑本道是洛阳大资塑业公司的全资子公司，拥有四座现代化工厂。我们提供一站式塑料原材料采购和技术咨询服务，供应超过 1200 种塑料制品，持有 ISO 及其他官方认证；产品远销全球 80 多个国家，并提供可靠的专业支持。': 'Henan Subendao ist eine 100 %-Tochter von Luoyang Dazi Plastic Industry und betreibt vier moderne Werke. Wir bieten Komplettbeschaffung von Kunststoffrohstoffen und technische Beratung, über 1.200 Artikel, ISO- und weitere offizielle Zertifizierungen sowie Export in über 80 Länder mit verlässlichem Service.',
+      '河南塑本道是洛阳大资塑业公司的全资子公司，拥有四座现代化工厂。我们提供一站式塑料原材料采购和技术咨询服务，供应超过 1200 种塑料制品，持有 ISO 及其他官方认证；产品远销全球 80 多个国家，并提供可靠的专业支持。': 'Henan Plasroot New Materials Co., Ltd. ist eine 100 %-Tochter von Luoyang Dazi Plastic Industry und betreibt vier moderne Werke. Wir bieten Komplettbeschaffung von Kunststoffrohstoffen und technische Beratung, über 1.200 Artikel, ISO- und weitere offizielle Zertifizierungen sowie Export in über 80 Länder mit verlässlichem Service.',
       'PP（均聚/共聚）· PE（HDPE/LDPE/LLDPE）· PS（GPPS）· ABS（标准/阻燃）': 'PP (Homo/Copolymer) · PE (HDPE/LDPE/LLDPE) · PS (GPPS) · ABS (Standard und flammhemmend)',
       '定制配方 · OEM / ODM': 'Individuelle Rezeptur · OEM / ODM',
       '一站式原料采购与技术咨询，支持原厂检测报告与 IMDG 合规包装，样品可快速寄送。': 'Komplettbeschaffung von Rohstoffen und technische Beratung, Werksprüfberichte, IMDG-konforme Verpackung und schneller Musterversand.',
@@ -217,7 +217,7 @@ window.I18N = {
 
     /* ---------------- Português ---------------- */
     pt: {
-      '河南塑本道是洛阳大资塑业公司的全资子公司，拥有四座现代化工厂。我们提供一站式塑料原材料采购和技术咨询服务，供应超过 1200 种塑料制品，持有 ISO 及其他官方认证；产品远销全球 80 多个国家，并提供可靠的专业支持。': 'A Henan Subendao é subsidiária integral da Luoyang Dazi Plastic Industry e opera quatro fábricas modernas. Oferecemos compra integrada de matérias-primas plásticas e consultoria técnica, mais de 1.200 itens, certificações ISO e oficiais, e exportamos para mais de 80 países com suporte profissional confiável.',
+      '河南塑本道是洛阳大资塑业公司的全资子公司，拥有四座现代化工厂。我们提供一站式塑料原材料采购和技术咨询服务，供应超过 1200 种塑料制品，持有 ISO 及其他官方认证；产品远销全球 80 多个国家，并提供可靠的专业支持。': 'A Henan Plasroot New Materials Co., Ltd. é subsidiária integral da Luoyang Dazi Plastic Industry e opera quatro fábricas modernas. Oferecemos compra integrada de matérias-primas plásticas e consultoria técnica, mais de 1.200 itens, certificações ISO e oficiais, e exportamos para mais de 80 países com suporte profissional confiável.',
       'PP（均聚/共聚）· PE（HDPE/LDPE/LLDPE）· PS（GPPS）· ABS（标准/阻燃）': 'PP (homo/copolímero) · PE (HDPE/LDPE/LLDPE) · PS (GPPS) · ABS (padrão e antichama)',
       '定制配方 · OEM / ODM': 'Formulação sob medida · OEM / ODM',
       '一站式原料采购与技术咨询，支持原厂检测报告与 IMDG 合规包装，样品可快速寄送。': 'Compra integrada de matérias-primas e consultoria técnica, laudos de fábrica, embalagem conforme a IMDG e envio rápido de amostras.',
@@ -265,7 +265,7 @@ window.I18N = {
 
     /* ---------------- Русский ---------------- */
     ru: {
-      '河南塑本道是洛阳大资塑业公司的全资子公司，拥有四座现代化工厂。我们提供一站式塑料原材料采购和技术咨询服务，供应超过 1200 种塑料制品，持有 ISO 及其他官方认证；产品远销全球 80 多个国家，并提供可靠的专业支持。': 'Henan Subendao — 100 % дочерняя компания Luoyang Dazi Plastic Industry, располагающая четырьмя современными заводами. Мы обеспечиваем комплексные закупки полимерного сырья и технический консалтинг, поставляем более 1200 позиций, имеем сертификаты ISO и других органов и экспортируем более чем в 80 стран с надёжной поддержкой.',
+      '河南塑本道是洛阳大资塑业公司的全资子公司，拥有四座现代化工厂。我们提供一站式塑料原材料采购和技术咨询服务，供应超过 1200 种塑料制品，持有 ISO 及其他官方认证；产品远销全球 80 多个国家，并提供可靠的专业支持。': 'Henan Plasroot New Materials Co., Ltd. — 100 % дочерняя компания Luoyang Dazi Plastic Industry, располагающая четырьмя современными заводами. Мы обеспечиваем комплексные закупки полимерного сырья и технический консалтинг, поставляем более 1200 позиций, имеем сертификаты ISO и других органов и экспортируем более чем в 80 стран с надёжной поддержкой.',
       'PP（均聚/共聚）· PE（HDPE/LDPE/LLDPE）· PS（GPPS）· ABS（标准/阻燃）': 'PP (гомо/сополимер) · PE (HDPE/LDPE/LLDPE) · PS (GPPS) · ABS (стандарт и огнестойкий)',
       '定制配方 · OEM / ODM': 'Индивидуальная рецептура · OEM / ODM',
       '一站式原料采购与技术咨询，支持原厂检测报告与 IMDG 合规包装，样品可快速寄送。': 'Комплексные закупки сырья и технический консалтинг, заводские протоколы испытаний, упаковка по IMDG и быстрая отправка образцов.',
@@ -313,7 +313,7 @@ window.I18N = {
 
     /* ---------------- العربية ---------------- */
     ar: {
-      '河南塑本道是洛阳大资塑业公司的全资子公司，拥有四座现代化工厂。我们提供一站式塑料原材料采购和技术咨询服务，供应超过 1200 种塑料制品，持有 ISO 及其他官方认证；产品远销全球 80 多个国家，并提供可靠的专业支持。': 'هينان سوبنداو شركة تابعة مملوكة بالكامل لشركة Luoyang Dazi Plastic Industry وتدير أربعة مصانع حديثة. نوفر توريداً متكاملاً للمواد الخام البلاستيكية واستشارات فنية، وأكثر من 1200 صنف، وشهادات ISO وغيرها من الشهادات الرسمية، ونصدر إلى أكثر من 80 دولة مع دعم مهني موثوق.',
+      '河南塑本道是洛阳大资塑业公司的全资子公司，拥有四座现代化工厂。我们提供一站式塑料原材料采购和技术咨询服务，供应超过 1200 种塑料制品，持有 ISO 及其他官方认证；产品远销全球 80 多个国家，并提供可靠的专业支持。': 'Henan Plasroot New Materials Co., Ltd. شركة تابعة مملوكة بالكامل لشركة Luoyang Dazi Plastic Industry وتدير أربعة مصانع حديثة. نوفر توريداً متكاملاً للمواد الخام البلاستيكية واستشارات فنية، وأكثر من 1200 صنف، وشهادات ISO وغيرها من الشهادات الرسمية، ونصدر إلى أكثر من 80 دولة مع دعم مهني موثوق.',
       'PP（均聚/共聚）· PE（HDPE/LDPE/LLDPE）· PS（GPPS）· ABS（标准/阻燃）': 'PP (هومو/كوبوليمر) · PE (HDPE/LDPE/LLDPE) · PS (GPPS) · ABS (قياسي ومقاوم للهب)',
       '定制配方 · OEM / ODM': 'تركيبة مخصصة · OEM / ODM',
       '一站式原料采购与技术咨询，支持原厂检测报告与 IMDG 合规包装，样品可快速寄送。': 'توريد متكامل للمواد الخام واستشارات فنية، تقارير اختبار المصنع، تغليف متوافق مع IMDG وإرسال سريع للعينات.',
@@ -361,7 +361,7 @@ window.I18N = {
 
     /* ---------------- 日本語 ---------------- */
     ja: {
-      '河南塑本道是洛阳大资塑业公司的全资子公司，拥有四座现代化工厂。我们提供一站式塑料原材料采购和技术咨询服务，供应超过 1200 种塑料制品，持有 ISO 及其他官方认证；产品远销全球 80 多个国家，并提供可靠的专业支持。': '河南塑本道は洛陽大資塑業の100%子会社で、近代的な4工場を運営しています。プラスチック原料のワンストップ調達と技術相談、1200品目以上の供給、ISO等の公的認証を有し、80か国以上へ輸出、信頼できる専門サポートを提供します。',
+      '河南塑本道是洛阳大资塑业公司的全资子公司，拥有四座现代化工厂。我们提供一站式塑料原材料采购和技术咨询服务，供应超过 1200 种塑料制品，持有 ISO 及其他官方认证；产品远销全球 80 多个国家，并提供可靠的专业支持。': 'Henan Plasroot New Materials Co., Ltd. は洛陽大資塑業の100%子会社で、近代的な4工場を運営しています。プラスチック原料のワンストップ調達と技術相談、1200品目以上の供給、ISO等の公的認証を有し、80か国以上へ輸出、信頼できる専門サポートを提供します。',
       'PP（均聚/共聚）· PE（HDPE/LDPE/LLDPE）· PS（GPPS）· ABS（标准/阻燃）': 'PP（ホモ／コポリマー）· PE（HDPE/LDPE/LLDPE）· PS（GPPS）· ABS（標準／難燃）',
       '定制配方 · OEM / ODM': 'カスタム配合 · OEM / ODM',
       '一站式原料采购与技术咨询，支持原厂检测报告与 IMDG 合规包装，样品可快速寄送。': '原料のワンストップ調達と技術相談、工場検査報告書、IMDG準拠包装、サンプルの迅速発送に対応。',
@@ -409,7 +409,7 @@ window.I18N = {
 
     /* ---------------- हिन्दी ---------------- */
     hi: {
-      '河南塑本道是洛阳大资塑业公司的全资子公司，拥有四座现代化工厂。我们提供一站式塑料原材料采购和技术咨询服务，供应超过 1200 种塑料制品，持有 ISO 及其他官方认证；产品远销全球 80 多个国家，并提供可靠的专业支持。': 'Henan Subendao, Luoyang Dazi Plastic Industry की पूर्ण स्वामित्व वाली सहायक कंपनी है और चार आधुनिक संयंत्र चलाती है। हम प्लास्टिक कच्चे माल की वन-स्टॉप खरीद और तकनीकी परामर्श देते हैं, 1200+ आइटम आपूर्ति करते हैं, ISO व अन्य आधिकारिक प्रमाणन रखते हैं, और 80+ देशों को विश्वसनीय पेशेवर सहायता के साथ निर्यात करते हैं।',
+      '河南塑本道是洛阳大资塑业公司的全资子公司，拥有四座现代化工厂。我们提供一站式塑料原材料采购和技术咨询服务，供应超过 1200 种塑料制品，持有 ISO 及其他官方认证；产品远销全球 80 多个国家，并提供可靠的专业支持。': 'Henan Plasroot New Materials Co., Ltd., Luoyang Dazi Plastic Industry की पूर्ण स्वामित्व वाली सहायक कंपनी है और चार आधुनिक संयंत्र चलाती है। हम प्लास्टिक कच्चे माल की वन-स्टॉप खरीद और तकनीकी परामर्श देते हैं, 1200+ आइटम आपूर्ति करते हैं, ISO व अन्य आधिकारिक प्रमाणन रखते हैं, और 80+ देशों को विश्वसनीय पेशेवर सहायता के साथ निर्यात करते हैं।',
       'PP（均聚/共聚）· PE（HDPE/LDPE/LLDPE）· PS（GPPS）· ABS（标准/阻燃）': 'PP (होमो/कोपॉलीमर) · PE (HDPE/LDPE/LLDPE) · PS (GPPS) · ABS (स्टैंडर्ड और फ्लेम-रेटार्डेंट)',
       '定制配方 · OEM / ODM': 'कस्टम फॉर्मूलेशन · OEM / ODM',
       '一站式原料采购与技术咨询，支持原厂检测报告与 IMDG 合规包装，样品可快速寄送。': 'कच्चे माल की वन-स्टॉप खरीद और तकनीकी परामर्श, मिल टेस्ट रिपोर्ट, IMDG-अनुरूप पैकिंग और तेज़ सैंपल डिस्पैच।',
