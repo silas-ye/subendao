@@ -1013,9 +1013,9 @@ a { color: inherit; }
 
 /* 未填写时的占位卡：保留版式，但不假装有联系方式 */
 .qcard--todo {
-  background: rgba(242, 238, 230, 0.03);
-  border: 1px dashed rgba(242, 238, 230, 0.18);
-  box-shadow: none;
+  background: linear-gradient(165deg, rgba(52, 52, 56, 0.94), rgba(14, 14, 16, 0.97));
+  border: 1px solid rgba(242, 238, 230, 0.08);
+  box-shadow: inset 0 1px 0 rgba(242, 238, 230, 0.07), 0 16px 32px -26px #000;
 }
 /* 未填写的卡片显示浅灰占位文字；空的店铺通栏条直接收起 */
 .qcard--todo .qcard__value {
@@ -1023,7 +1023,7 @@ a { color: inherit; }
   font-family: var(--body);
   font-size: 12.5px;
   font-weight: 400;
-  color: rgba(242, 238, 230, 0.42);
+  color: rgba(242, 238, 230, 0.38);
   letter-spacing: 0.02em;
 }
 
