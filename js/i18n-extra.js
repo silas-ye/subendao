@@ -121,16 +121,16 @@
       hi: '2022 से · 3+ वर्ष पॉलिमर निर्यात'
     },
     {
-      en: 'Wholly-owned by Luoyang Dazi Plastic Industry',
+      en: 'Henan Plasroot New Materials Co., Ltd. is wholly owned by Luoyang Dazi Plastic Industry',
       zh: '河南塑本道新材料有限公司为洛阳大资塑业全资子公司',
-      es: 'Filial 100 % de Luoyang Dazi Plastic Industry',
-      fr: 'Filiale à 100 % de Luoyang Dazi Plastic Industry',
-      de: '100 %-Tochter von Luoyang Dazi Plastic Industry',
-      pt: 'Subsidiária integral da Luoyang Dazi Plastic Industry',
-      ru: '100 % дочерняя компания Luoyang Dazi Plastic Industry',
-      ar: 'مملوكة بالكامل لشركة Luoyang Dazi Plastic Industry',
-      ja: '洛陽大志塑料の100%子会社',
-      hi: 'Luoyang Dazi Plastic Industry का पूर्ण स्वामित्व'
+      es: 'Henan Plasroot New Materials Co., Ltd. es filial 100 % de Luoyang Dazi Plastic Industry',
+      fr: 'Henan Plasroot New Materials Co., Ltd. est une filiale à 100 % de Luoyang Dazi Plastic Industry',
+      de: 'Henan Plasroot New Materials Co., Ltd. ist eine 100 %-Tochter von Luoyang Dazi Plastic Industry',
+      pt: 'A Henan Plasroot New Materials Co., Ltd. é subsidiária integral da Luoyang Dazi Plastic Industry',
+      ru: 'Henan Plasroot New Materials Co., Ltd. — 100 % дочерняя компания Luoyang Dazi Plastic Industry',
+      ar: 'شركة Henan Plasroot New Materials Co., Ltd. مملوكة بالكامل لشركة Luoyang Dazi Plastic Industry',
+      ja: 'Henan Plasroot New Materials Co., Ltd. は洛陽大資塑業の100%子会社',
+      hi: 'Henan Plasroot New Materials Co., Ltd. Luoyang Dazi Plastic Industry की पूर्ण स्वामित्व वाली सहायक कंपनी है'
     },
     {
       en: 'Luoyang, Henan, China',

@@ -1,6 +1,6 @@
 window.CARD = {
   "meta": {
-    "version": "1.0.21",
+    "version": "1.0.22",
     "updatedAt": "2026-12-01",
     "themeColor": "#0A0A0B"
   },
@@ -92,7 +92,7 @@ window.CARD = {
     },
     {
       "k": "归属",
-      "v": "Wholly-owned by Luoyang Dazi Plastic Industry"
+      "v": "Henan Plasroot New Materials Co., Ltd. is wholly owned by Luoyang Dazi Plastic Industry"
     },
     {
       "k": "经验",
