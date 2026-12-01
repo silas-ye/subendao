@@ -1,6 +1,6 @@
 window.CARD = {
   "meta": {
-    "version": "1.0.31",
+    "version": "1.0.32",
     "updatedAt": "2026-12-01",
     "themeColor": "#0A0A0B"
   },
@@ -13,10 +13,10 @@ window.CARD = {
     "location": "Luoyang, Henan, China",
     "timezone": "GMT+8",
     "bio": "我们提供一站式塑料原材料采购和技术咨询服务，供应超过 1200 种塑料制品，持有 ISO 及其他官方认证；产品远销全球 80 多个国家，并提供可靠的专业支持。",
-    "name": "Aaron",
-    "familyName": "",
+    "name": "Aaron YANG",
+    "familyName": "YANG",
     "givenName": "Aaron",
-    "initials": "A"
+    "initials": "AY"
   },
   "contact": {
     "phone": {
