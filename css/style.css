@@ -735,13 +735,13 @@ a { color: inherit; }
   font-size: 12px;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: var(--paper);
+  color: var(--orange);
 }
 
 .chips li:first-child {
   background: rgba(242, 238, 230, 0.09);
   border-color: rgba(242, 238, 230, 0.22);
-  color: var(--paper);
+  color: var(--orange);
 }
 
 .hint {
