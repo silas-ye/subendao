@@ -246,7 +246,7 @@
 
   function renderQuote() {
     var grid = $('#quoteCards');
-    var cta = $('#quoteCta');
+    /* var cta = $('#quoteCta'); 按需求不再渲染按钮 */
     if (!grid) return;
 
     var c = CARD.contact || {};
@@ -334,43 +334,7 @@
       grid.appendChild(card);
     });
 
-    /* 左侧按钮：始终渲染两个固定入口；缺失数据的先置灰占位，补上后自动变成可点链接 */
-    if (cta) {
-      var items = [
-        {
-          label: 'WhatsApp me',
-          icon: 'wa',
-          href: wa.number ? 'https://wa.me/' + String(wa.number).replace(/[^0-9]/g, '') : '',
-          ready: !!wa.number
-        },
-        {
-          label: 'Email',
-          icon: 'mail',
-          href: c.email ? 'mailto:' + c.email : '',
-          ready: !!c.email
-        }
-      ];
-      if (c.website) items.push({ label: 'Online showroom', icon: 'globe', href: c.website, ready: true });
-
-      items.forEach(function (item) {
-        var node;
-        if (item.ready) {
-          node = el('a', 'btn btn--paper');
-          node.href = item.href;
-          if (/^https?:/i.test(item.href)) {
-            node.target = '_blank';
-            node.rel = 'noopener';
-          }
-        } else {
-          node = el('span', 'btn btn--paper is-pending');
-          node.setAttribute('aria-disabled', 'true');
-          node.setAttribute('title', '未补充，暂不可点');
-        }
-        node.appendChild(icon('i-' + item.icon));
-        node.appendChild(document.createTextNode(item.label));
-        cta.appendChild(node);
-      });
-    }
+    /* 按需求：报价区不放 WhatsApp / Email 按钮，保持文案区干净 */
 
     /* 报价区自带的小二维码（和主名片同内容，尺寸更小） */
     var mini = $('#qrMini');
