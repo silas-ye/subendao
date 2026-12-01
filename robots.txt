@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+# 子名片自带 meta noindex，不会被收录；这里只保证主页可正常抓取

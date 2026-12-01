@@ -1,0 +1,10 @@
+# 本地私有：名片花名册含姓名/电话/邮箱，不进公开仓库
+cards.json
+cards.local.json
+
+# 生成物与临时文件
+dist/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

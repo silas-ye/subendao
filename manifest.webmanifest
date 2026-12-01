@@ -1,0 +1,36 @@
+{
+  "name": "PLASROOT · 塑料原料出口电子名片",
+  "short_name": "PLASROOT",
+  "description": "DAZI (LUOYANG) IMPORT AND EXPORT CO., LTD. — PP / PE / PS / ABS 塑胶原料一站式供应，出口 80+ 国家",
+  "lang": "zh-CN",
+  "dir": "ltr",
+  "id": "./",
+  "start_url": "./?src=pwa",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "portrait-primary",
+  "background_color": "#0B0A09",
+  "theme_color": "#0E0D0B",
+  "categories": ["business", "productivity"],
+  "icons": [
+    {
+      "src": "assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
