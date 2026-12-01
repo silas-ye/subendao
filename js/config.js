@@ -1,6 +1,6 @@
 window.CARD = {
   "meta": {
-    "version": "1.0.19",
+    "version": "1.0.20",
     "updatedAt": "2026-12-01",
     "themeColor": "#0A0A0B"
   },
@@ -12,7 +12,7 @@ window.CARD = {
     "department": "International Sales",
     "location": "Luoyang, Henan, China",
     "timezone": "GMT+8",
-    "bio": "河南塑本道是洛阳大资塑业公司的全资子公司，拥有四座现代化工厂。我们提供一站式塑料原材料采购和技术咨询服务，供应超过 1200 种塑料制品，持有 ISO 及其他官方认证；产品远销全球 80 多个国家，并提供可靠的专业支持。",
+    "bio": "河南塑本道新材料有限公司是洛阳大资塑业公司的全资子公司，拥有四座现代化工厂。我们提供一站式塑料原材料采购和技术咨询服务，供应超过 1200 种塑料制品，持有 ISO 及其他官方认证；产品远销全球 80 多个国家，并提供可靠的专业支持。",
     "name": "Sales Team",
     "familyName": "Team",
     "givenName": "Sales",
