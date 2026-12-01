@@ -1,13 +1,13 @@
 window.CARD = {
   "meta": {
-    "version": "1.0.2",
+    "version": "1.0.3",
     "updatedAt": "2026-12-01",
     "themeColor": "#0E0D0B"
   },
   "person": {
     "title": "International Sales · Plastic Raw Materials",
     "role": "PP · PE · PS · ABS · PP Jumbo Bag",
-    "company": "DAZI (LUOYANG) IMPORT AND EXPORT CO., LTD.",
+    "company": "Henan Plasroot New Materials Co., Ltd.",
     "companyShort": "SUBENDAO",
     "department": "International Sales",
     "location": "Luoyang, Henan, China",
