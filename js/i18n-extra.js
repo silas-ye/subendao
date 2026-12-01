@@ -122,7 +122,7 @@
     },
     {
       en: 'Wholly-owned by Luoyang Dazi Plastic Industry',
-      zh: '洛阳大资塑业全资子公司',
+      zh: '河南塑本道新材料有限公司为洛阳大资塑业全资子公司',
       es: 'Filial 100 % de Luoyang Dazi Plastic Industry',
       fr: 'Filiale à 100 % de Luoyang Dazi Plastic Industry',
       de: '100 %-Tochter von Luoyang Dazi Plastic Industry',
