@@ -6,6 +6,7 @@
 | --- | --- | --- |
 | `(根)` | Sales Team | https://silas-ye.github.io/subendao/ |
 | `gary` | Gary | https://silas-ye.github.io/subendao/gary/ |
+| `iris` | Iris | https://silas-ye.github.io/subendao/iris/ |
 
 ## 规则
 

@@ -8,8 +8,8 @@
  * 改动页面后：把 VERSION 加一，用户端会出现「发现新版本」按钮。
  * ========================================================================= */
 
-var VERSION = 'v1.0.28';
-var BUILD = '1.0.28';
+var VERSION = 'v1.0.29';
+var BUILD = '1.0.29';
 var SLUG = 'gary';   // 多名片部署时由构建脚本注入（如 'wang'），保证同域下互不覆盖
 var PREFIX = 'card-' + (SLUG ? SLUG + '-' : '');
 var CACHE = PREFIX + VERSION;
@@ -18,14 +18,14 @@ var ASSETS = [
   './',
   './index.html',
   './manifest.webmanifest',
-  './css/style.css?v=1.0.28',
-  './js/config.js?v=1.0.28',
-  './js/i18n-extra.js?v=1.0.28',
-  './js/i18n.js?v=1.0.28',
-  './js/vcard.js?v=1.0.28',
-  './js/qr.js?v=1.0.28',
-  './js/qr-tables.js?v=1.0.28',
-  './js/app.js?v=1.0.28',
+  './css/style.css?v=1.0.29',
+  './js/config.js?v=1.0.29',
+  './js/i18n-extra.js?v=1.0.29',
+  './js/i18n.js?v=1.0.29',
+  './js/vcard.js?v=1.0.29',
+  './js/qr.js?v=1.0.29',
+  './js/qr-tables.js?v=1.0.29',
+  './js/app.js?v=1.0.29',
   './assets/avatar.png',
   './assets/brand-mark.png',
   './assets/logo-mark.svg',
