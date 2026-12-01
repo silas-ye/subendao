@@ -1391,3 +1391,47 @@ a { color: inherit; }
 
 .row__value,
 .qcard__value { unicode-bidi: plaintext; }
+
+/* =========================================================================
+ * 可选配色：通过 ?theme=c / ?theme=d 或 <html data-theme> 切换
+ * 只覆盖底色与卡片渐变，文字、橙色强调、间距一律不动
+ * ========================================================================= */
+html[data-theme='c'] {
+  --ink: #0a0a0b;
+  --ink-2: #1a1a1c;
+  --ink-3: #232326;
+}
+html[data-theme='c'] body {
+  background:
+    radial-gradient(920px 520px at 82% -12%, rgba(255, 90, 31, 0.18), transparent 62%),
+    radial-gradient(680px 460px at -6% 14%, rgba(255, 122, 69, 0.06), transparent 58%),
+    #0a0a0b;
+}
+html[data-theme='c'] .card {
+  background:
+    linear-gradient(158deg, rgba(32, 32, 35, 0.96), rgba(10, 10, 11, 0.98) 62%),
+    #1a1a1c;
+}
+html[data-theme='c'] .panel {
+  background: linear-gradient(180deg, rgba(38, 38, 41, 0.62), rgba(15, 15, 17, 0.62));
+}
+
+html[data-theme='d'] {
+  --ink: #120708;
+  --ink-2: #241012;
+  --ink-3: #2f1518;
+}
+html[data-theme='d'] body {
+  background:
+    radial-gradient(920px 520px at 82% -12%, rgba(255, 90, 31, 0.20), transparent 62%),
+    radial-gradient(680px 460px at -6% 14%, rgba(198, 60, 74, 0.10), transparent 58%),
+    #120708;
+}
+html[data-theme='d'] .card {
+  background:
+    linear-gradient(158deg, rgba(46, 19, 22, 0.96), rgba(14, 6, 7, 0.98) 62%),
+    #241012;
+}
+html[data-theme='d'] .panel {
+  background: linear-gradient(180deg, rgba(52, 22, 26, 0.62), rgba(20, 9, 11, 0.62));
+}
