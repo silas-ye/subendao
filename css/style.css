@@ -27,13 +27,13 @@
 }
 
 :root {
-  --ink: #0a0a0b;
-  --ink-2: #1a1a1c;
-  --ink-3: #232326;
+  --ink: #050506;
+  --ink-2: #101012;
+  --ink-3: #191919;
   --paper: #f2eee6;
   --paper-dim: rgba(242, 238, 230, 0.44);
-  --orange: #9a9a94;
-  --orange-soft: rgba(154, 154, 148, 0.14);
+  --orange: #b8b8b1;
+  --orange-soft: rgba(184, 184, 177, 0.16);
   --line: rgba(242, 238, 230, 0.11);
 
   --display: 'Barlow Condensed', 'Bahnschrift SemiCondensed', 'Arial Narrow', system-ui, sans-serif;
@@ -202,7 +202,7 @@ a { color: inherit; }
   border: 1px solid rgba(242, 238, 230, 0.13);
   border-radius: 22px;
   background:
-    linear-gradient(158deg, rgba(32, 32, 35, 0.96), rgba(10, 10, 11, 0.98) 62%),
+    linear-gradient(158deg, rgba(26, 26, 29, 0.96), rgba(7, 7, 8, 0.98) 62%),
     var(--ink-2);
   box-shadow: var(--shadow-card);
   overflow: hidden;
@@ -336,7 +336,7 @@ a { color: inherit; }
 .langbar__caret {
   width: 9px;
   height: 5.4px;
-  color: rgba(242, 238, 230, 0.55);
+  color: rgba(242, 238, 230, 0.68);
   transition: transform 0.2s ease;
 }
 
@@ -388,7 +388,7 @@ a { color: inherit; }
   font-style: normal;
   font-size: 8.5px;
   letter-spacing: 0.1em;
-  color: rgba(242, 238, 230, 0.3);
+  color: rgba(242, 238, 230, 0.5);
 }
 
 .langmenu__item.is-active {
@@ -581,7 +581,7 @@ a { color: inherit; }
   font-size: 12px;
   letter-spacing: 0.16em;
   white-space: nowrap;
-  color: rgba(242, 238, 230, 0.4);
+  color: rgba(242, 238, 230, 0.58);
   animation: slide 30s linear infinite;
 }
 
@@ -605,7 +605,7 @@ a { color: inherit; }
   padding: 19px 18px;
   border: 1px solid var(--line);
   border-radius: var(--radius);
-  background: linear-gradient(180deg, rgba(38, 38, 41, 0.62), rgba(15, 15, 17, 0.62));
+  background: linear-gradient(180deg, rgba(30, 30, 33, 0.62), rgba(11, 11, 12, 0.62));
   animation: rise 0.65s cubic-bezier(0.16, 0.84, 0.34, 1) both;
   animation-delay: 0.06s;
 }
@@ -653,7 +653,7 @@ a { color: inherit; }
   font-size: 9px;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: rgba(242, 238, 230, 0.38);
+  color: rgba(242, 238, 230, 0.56);
   white-space: nowrap;
 }
 
@@ -668,7 +668,7 @@ a { color: inherit; }
   border-radius: 4px;
   font-size: 8.5px;
   letter-spacing: 0.14em;
-  color: rgba(242, 238, 230, 0.56);
+  color: rgba(242, 238, 230, 0.68);
 }
 
 /* 联系方式列表 */
@@ -701,7 +701,7 @@ a { color: inherit; }
   font-size: 8.5px;
   letter-spacing: 0.15em;
   text-transform: uppercase;
-  color: rgba(242, 238, 230, 0.36);
+  color: rgba(242, 238, 230, 0.54);
 }
 
 .row__value {
@@ -743,7 +743,7 @@ a { color: inherit; }
   margin: 13px 0 0;
   font-size: 10.5px;
   line-height: 1.6;
-  color: rgba(242, 238, 230, 0.34);
+  color: rgba(242, 238, 230, 0.52);
 }
 
 /* ============================ 页脚 ============================ */
@@ -757,7 +757,7 @@ a { color: inherit; }
   padding-top: 14px;
   border-top: 1px solid rgba(242, 238, 230, 0.08);
   font-size: 10.5px;
-  color: rgba(242, 238, 230, 0.34);
+  color: rgba(242, 238, 230, 0.52);
 }
 
 .foot__left { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
@@ -778,7 +778,7 @@ a { color: inherit; }
   border: 1px solid var(--line);
   background:
     radial-gradient(90% 120% at 100% 0%, rgba(255, 255, 255, 0.05), transparent 62%),
-    linear-gradient(158deg, rgba(32, 32, 35, 0.92), rgba(12, 12, 14, 0.96) 62%);
+    linear-gradient(158deg, rgba(26, 26, 29, 0.92), rgba(8, 8, 9, 0.96) 62%);
   color: var(--paper);
   display: grid;
   gap: 18px;
@@ -856,7 +856,7 @@ a { color: inherit; }
 .quote__stat span {
   font-size: 9.5px;
   letter-spacing: 0.12em;
-  color: rgba(242, 238, 230, 0.5);
+  color: rgba(242, 238, 230, 0.64);
 }
 
 .btn--paper {
@@ -1025,7 +1025,7 @@ a { color: inherit; }
   font-family: var(--body);
   font-size: 12.5px;
   font-weight: 400;
-  color: rgba(242, 238, 230, 0.38);
+  color: rgba(242, 238, 230, 0.56);
   letter-spacing: 0.02em;
 }
 
@@ -1138,7 +1138,7 @@ a { color: inherit; }
   margin: 12px 0 0;
   font-size: 10.5px;
   line-height: 1.7;
-  color: rgba(242, 238, 230, 0.36);
+  color: rgba(242, 238, 230, 0.54);
 }
 
 .editor__note code {
