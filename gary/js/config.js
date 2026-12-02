@@ -1,6 +1,6 @@
 window.CARD = {
   "meta": {
-    "version": "1.0.33",
+    "version": "1.0.34",
     "updatedAt": "2026-12-02",
     "themeColor": "#0A0A0B"
   },
@@ -120,7 +120,6 @@ window.CARD = {
     "Custom Compound"
   ],
   "quote": {
-    "eyebrow": "04 · QUOTE",
     "title": "Request a Quote & Loading Plan.",
     "lead": "告诉我目标市场、数量和牌号要求，我会回你 CIF 报价、包装方案与交期；常备 1200+ 品类，样品可快速寄送。"
   },
