@@ -84,15 +84,22 @@
 
     /* 数据条右侧「复制名片信息」：一次复制 WhatsApp / WeChat / Email / Phone */
     var actions = $('#statsAction');
-    if (actions && !$('#copyCardBtn')) {
-      var btn = el('button', 'btn');
-      btn.type = 'button';
-      btn.id = 'copyCardBtn';
-      btn.dataset.copyCard = '1';   // 单文件版靠这个属性触发同款复制
-      btn.appendChild(icon('i-copy'));
-      btn.appendChild(document.createTextNode('复制名片信息'));
-      btn.addEventListener('click', function () { copyCardInfo(); });
-      actions.appendChild(btn);
+    if (actions) {
+      var btn = $('#copyCardBtn');
+      if (!btn) {
+        btn = el('button', 'btn');
+        btn.type = 'button';
+        btn.id = 'copyCardBtn';
+        btn.dataset.copyCard = '1';   // 单文件版靠这个属性触发同款复制
+        btn.appendChild(icon('i-copy'));
+        btn.appendChild(document.createTextNode('复制名片信息'));
+        actions.appendChild(btn);
+      }
+      /* 烘焙出来的按钮也要能点：只绑一次 */
+      if (!btn.dataset.bound) {
+        btn.dataset.bound = '1';
+        btn.addEventListener('click', function () { copyCardInfo(); });
+      }
     }
 
     document.title = (p.name || '电子名片') + ' — ' + (p.company || '') + ' 电子名片';
@@ -110,7 +117,9 @@
   /* ---------------- 数据条 / 事实表 / 标签 ---------------- */
   function renderLists() {
     var stats = $('#stats');
-    if (stats) {
+    /* 构建时已烘焙，容器里有内容就不再重建（省一次整块 DOM 创建与重排） */
+    if (stats && !stats.children.length) {
+      stats.innerHTML = '';
       (CARD.stats || []).forEach(function (item) {
         var li = el('li');
         li.appendChild(el('b', null, item.value));
@@ -120,7 +129,8 @@
     }
 
     var facts = $('#facts');
-    if (facts) {
+    if (facts && !facts.children.length) {
+      facts.innerHTML = '';
       (CARD.facts || []).forEach(function (item) {
         facts.appendChild(el('dt', null, item.k));
         facts.appendChild(el('dd', null, item.v));
@@ -128,12 +138,14 @@
     }
 
     var badges = $('#badges');
-    if (badges) {
+    if (badges && !badges.children.length) {
+      badges.innerHTML = '';
       (CARD.badges || []).forEach(function (item) { badges.appendChild(el('span', null, item)); });
     }
 
     var chips = $('#chips');
-    if (chips) {
+    if (chips && !chips.children.length) {
+      chips.innerHTML = '';
       (CARD.capabilities || []).forEach(function (item) { chips.appendChild(el('li', null, item)); });
     }
 
@@ -145,6 +157,9 @@
   function renderContacts() {
     var list = $('#contactRows');
     if (!list) return;
+    /* 已烘焙则直接返回，避免与静态内容叠成两份 */
+    if (list.children.length) return;
+    list.innerHTML = '';
 
     (CARD.contactItems || []).forEach(function (item) {
       if (!item.value) return; // 空值行不渲染

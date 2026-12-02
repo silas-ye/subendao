@@ -16,6 +16,7 @@
 """
 
 import datetime
+import base64
 import json
 from urllib.parse import urlparse
 import os
@@ -136,6 +137,9 @@ def sync_version(target, version):
     with open(path, encoding='utf-8') as fh:
         html = fh.read()
     html = re.sub(r'\?v=[\d.]+', '?v=' + version, html)
+    # 页脚版本号静态写入，避免脚本未跑完时显示占位的 1.0.0
+    html = re.sub(r'(<span id="verText">)(.*?)(</span>)',
+                  lambda m: m.group(1) + version + m.group(3), html, count=1)
     with open(path, 'w', encoding='utf-8', newline='\n') as fh:
         fh.write(html)
 
@@ -324,6 +328,8 @@ def main():
             copy_template(target, avoid_dirs - {slug})
 
         bake_identity(target, card, defaults, is_root)
+        bake_panels(target, card, defaults)
+        bake_inline_images(target)
         bake_identity_css(target)
         render_card(target, card, defaults, site_url, version, updated, is_root, site_path)
         for alias in card.get('aliases') or []:
@@ -384,6 +390,117 @@ def bake_identity(target, card, defaults, is_root):
     if '<!--bake:start-->' not in html:
         html = html.replace('<div class="quote__cards" id="quoteCards"></div>',
                             '<div class="quote__cards" id="quoteCards">' + cards_html + '</div>', 1)
+
+    open(path, 'w', encoding='utf-8', newline='\n').write(html)
+
+
+
+def bake_panels(target, card, defaults):
+    """把数据条 / 公司档案 / 产品信息 / 供应能力直接写进静态 HTML。
+
+    这些区块原本全靠 app.js 构建，慢网下先看到空面板再"跳"出内容。
+    本站在报价区不渲染按钮，因此不烘焙 #quoteCta。
+    """
+    path = os.path.join(target, 'index.html')
+    if not os.path.exists(path):
+        return
+    html = open(path, encoding='utf-8').read()
+
+    def esc(v):
+        return (str(v).replace('&', '&amp;').replace('<', '&lt;')
+                .replace('>', '&gt;').replace('"', '&quot;'))
+
+    def icon(name):
+        return ('<svg class="icon" aria-hidden="true"><use href="#i-%s" '
+                'xlink:href="#i-%s"></use></svg>' % (name, name))
+
+    def fill(anchor, inner):
+        nonlocal html
+        pattern = r'(<(ul|div|p|dl)[^>]*id="%s"[^>]*>)(.*?)(</\2>)' % anchor
+        new_html, n = re.subn(pattern, lambda m: m.group(1) + inner + m.group(4),
+                              html, count=1, flags=re.S)
+        if n:
+            html = new_html
+        else:
+            print('  ! 未找到烘焙锚点 #%s' % anchor)
+
+    fill('stats', ''.join(
+        '<li><b>%s</b><span>%s</span></li>' % (esc(i['value']), esc(i['label']))
+        for i in defaults['stats']))
+
+    fill('statsAction',
+         '<button class="btn" type="button" id="copyCardBtn" data-copy-card="1">%s复制名片信息</button>'
+         % icon('copy'))
+
+    fill('bio', esc(defaults['person'].get('bio', '')))
+    fill('facts', ''.join('<dt>%s</dt><dd>%s</dd>' % (esc(i['k']), esc(i['v']))
+                          for i in defaults['facts']))
+    fill('badges', ''.join('<span>%s</span>' % esc(b) for b in defaults['badges']))
+
+    rows = []
+    for item in defaults['contactItems']:
+        value = (item.get('value') or '').strip()
+        if not value:
+            continue
+        if item.get('href'):
+            body = '<a class="row__value" href="%s">%s</a>' % (esc(item['href']), esc(value))
+        else:
+            body = '<span class="row__value">%s</span>' % esc(value)
+        rows.append('<li class="row"><span class="row__icon">%s</span>'
+                    '<div><div class="row__label">%s</div>%s</div></li>'
+                    % (icon(item['icon']), esc(item['label']), body))
+    fill('contactRows', ''.join(rows))
+
+    fill('chips', ''.join('<li>%s</li>' % esc(c) for c in defaults['capabilities']))
+
+    open(path, 'w', encoding='utf-8', newline='\n').write(html)
+
+
+INLINE_LIMIT = 24 * 1024
+
+
+def bake_inline_images(target):
+    """顶部/密码页 logo 直接内联；头像小于 24KB 也内联，否则用 preload 抢优先级。"""
+    path = os.path.join(target, 'index.html')
+    if not os.path.exists(path):
+        return
+    html = open(path, encoding='utf-8').read()
+
+    cache = {}
+
+    def data_uri(rel):
+        if rel not in cache:
+            raw = open(os.path.join(target, rel), 'rb').read()
+            cache[rel] = 'data:image/png;base64,' + base64.b64encode(raw).decode('ascii')
+        return cache[rel]
+
+    # logo：两张都小，一律内联
+    for marker, rel in (('gate__mark', 'assets/brand-mark.png'),
+                        ('brand__mark', 'assets/brand-mark.png')):
+        img_path = os.path.join(target, rel)
+        if not os.path.exists(img_path):
+            continue
+        pattern = r'(<img[^>]*%s[^>]*src=")[^"]*(")' % re.escape(marker)
+        html, n = re.subn(pattern, lambda m: m.group(1) + data_uri(rel) + m.group(2),
+                          html, count=1)
+        if n:
+            print('  · %s 内联（%.1f KB）' % (rel, os.path.getsize(img_path) / 1024.0))
+
+    # 头像：够小就内联，否则提前 preload，别等 CSS/JS 之后才发现它
+    avatar = os.path.join(target, 'assets/avatar.png')
+    if os.path.exists(avatar):
+        size = os.path.getsize(avatar)
+        if size <= INLINE_LIMIT:
+            pattern = r'(<img[^>]*id="avatar"[^>]*src=")[^"]*(")'
+            html, n = re.subn(pattern, lambda m: m.group(1) + data_uri('assets/avatar.png') + m.group(2),
+                              html, count=1)
+            if n:
+                print('  · avatar 内联（%.1f KB）' % (size / 1024.0))
+        elif 'rel="preload" href="assets/avatar.png"' not in html:
+            html = re.sub(r'(<link rel="stylesheet" href="css/style\.css[^"]*">)',
+                          r'\1\n<link rel="preload" href="assets/avatar.png" as="image" fetchpriority="high">',
+                          html, count=1)
+            print('  · avatar %.1f KB 保留外链，改用 preload 抢先' % (size / 1024.0))
 
     open(path, 'w', encoding='utf-8', newline='\n').write(html)
 

@@ -12,17 +12,18 @@
 <meta property="og:description" content="PP / PE / PS / ABS 颗粒 · 1200+ 品类 · 出口 80+ 国家 · 离线可查看的电子名片">
 
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" href="assets/icons/favicon.svg?v=1.0.41" type="image/svg+xml">
-  <link rel="icon" href="assets/icons/favicon-32.png?v=1.0.41" sizes="32x32" type="image/png">
-  <link rel="icon" href="assets/icons/favicon-16.png?v=1.0.41" sizes="16x16" type="image/png">
-<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png?v=1.0.41">
+<link rel="icon" href="assets/icons/favicon.svg?v=1.0.42" type="image/svg+xml">
+  <link rel="icon" href="assets/icons/favicon-32.png?v=1.0.42" sizes="32x32" type="image/png">
+  <link rel="icon" href="assets/icons/favicon-16.png?v=1.0.42" sizes="16x16" type="image/png">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png?v=1.0.42">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="subendao 名片">
 <link rel="preload" href="assets/fonts/barlow-condensed-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/inter-var-400-600.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="css/style.css?v=1.0.41">
+<link rel="stylesheet" href="css/style.css?v=1.0.42">
+<link rel="preload" href="assets/avatar.png" as="image" fetchpriority="high">
 </head>
 <body>
 
@@ -46,7 +47,7 @@
 <!-- ===== 可选：纯前端访问密码（config.lock.enabled = true 时出现） ===== -->
 <div class="gate" id="gate" hidden>
   <form class="gate__box" id="gateForm" novalidate>
-    <img class="gate__mark" src="assets/brand-mark.png" width="64" height="34" alt="">
+    <img class="gate__mark" src="data:image/png;base64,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" width="64" height="34" alt="">
     <p class="eyebrow eyebrow--gate">PROTECTED CARD</p>
     <h2 id="gateTitle">这是一个受保护的电子名片</h2>
     <p class="gate__hint" id="gateHint">请输入访问密码</p>
@@ -59,7 +60,7 @@
 
 <header class="topbar">
   <div class="brand">
-    <img class="brand__mark" src="assets/brand-mark.png" width="27" height="25" alt="">
+    <img class="brand__mark" src="data:image/png;base64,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" width="27" height="25" alt="">
     <span class="brand__name" data-bind="person.companyShort">SUBENDAO</span>
     <span class="brand__tag">LUOYANG · CN</span>
   </div>
@@ -116,8 +117,8 @@
 
     <!-- 成立时间 / 产能等背景数据，移到联系卡之后 -->
     <div class="stats-row">
-      <ul class="stats" id="stats"></ul>
-      <div class="stats-row__action" id="statsAction"></div>
+      <ul class="stats" id="stats"><li><b>2022</b><span>成立年份</span></li><li><b>80+</b><span>出口国家</span></li><li><b>1200+</b><span>塑料品类</span></li></ul>
+      <div class="stats-row__action" id="statsAction"><button class="btn" type="button" id="copyCardBtn" data-copy-card="1"><svg class="icon" aria-hidden="true"><use href="#i-copy" xlink:href="#i-copy"></use></svg>复制名片信息</button></div>
     </div>
 
   </section>
@@ -134,20 +135,20 @@
   <div class="grid">
     <section class="panel" aria-labelledby="dossierTitle">
       <header class="panel__head"><h2 id="dossierTitle">Dossier</h2></header>
-      <p class="panel__lead" id="bio"></p>
-      <dl class="facts" id="facts"></dl>
-      <div class="badges" id="badges"></div>
+      <p class="panel__lead" id="bio">我们提供一站式塑料原材料采购和技术咨询服务，供应超过 1200 种塑料制品，持有 ISO 及其他官方认证；产品远销全球 80 多个国家，并提供可靠的专业支持。</p>
+      <dl class="facts" id="facts"><dt>基地</dt><dd>Luoyang 30,000–50,000 m² plant</dd><dt>团队</dt><dd>301–500 staff · in-house R&amp;D · 5–10 QA/QC</dd><dt>车间</dt><dd>Class 100k cleanroom</dd><dt>认证</dt><dd>ISO 9001 / 14001 / OHSAS 18001 / 22000 (Intertek)</dd><dt>归属</dt><dd>Henan Plasroot New Materials Co., Ltd. is wholly owned by Luoyang Dazi Plastic Industry</dd><dt>经验</dt><dd>Since 2022 · 3+ years polymer export</dd></dl>
+      <div class="badges" id="badges"><span>INTERTEK VERIFIED</span><span>ISO 9001 · 14001</span><span>IMDG COMPLIANT</span><span>TRADE ASSURANCE</span></div>
     </section>
 
     <section class="panel" aria-labelledby="contactTitle">
       <header class="panel__head"><h2 id="contactTitle">Product Info</h2></header>
-      <ul class="rows" id="contactRows"></ul>
+      <ul class="rows" id="contactRows"><li class="row"><span class="row__icon"><svg class="icon" aria-hidden="true"><use href="#i-globe" xlink:href="#i-globe"></use></svg></span><div><div class="row__label">主营 / Main Lines</div><span class="row__value">PP（均聚/共聚）· PE（HDPE/LDPE/LLDPE）· PS（GPPS）· ABS（标准/阻燃）</span></div></li><li class="row"><span class="row__icon"><svg class="icon" aria-hidden="true"><use href="#i-check" xlink:href="#i-check"></use></svg></span><div><div class="row__label">定制 / Customization</div><span class="row__value">定制配方 · OEM / ODM</span></div></li><li class="row"><span class="row__icon"><svg class="icon" aria-hidden="true"><use href="#i-truck" xlink:href="#i-truck"></use></svg></span><div><div class="row__label">交付 / Delivery</div><span class="row__value">T/T · L/C · Escrow · FOB / CIF / EXW</span></div></li><li class="row"><span class="row__icon"><svg class="icon" aria-hidden="true"><use href="#i-box" xlink:href="#i-box"></use></svg></span><div><div class="row__label">品类 / Range</div><span class="row__value">PS · PVC · PET · PC · POM · EVA · SBS · POE</span></div></li><li class="row"><span class="row__icon"><svg class="icon" aria-hidden="true"><use href="#i-chat" xlink:href="#i-chat"></use></svg></span><div><div class="row__label">服务 / Service</div><span class="row__value">一站式采购 · 技术咨询 · 样品寄送 · 专业支持</span></div></li></ul>
 
     </section>
 
     <section class="panel panel--wide" aria-labelledby="capTitle">
       <header class="panel__head"><h2 id="capTitle">Capability</h2></header>
-      <ul class="chips" id="chips"></ul>
+      <ul class="chips" id="chips"><li>PP</li><li>PE</li><li>PS</li><li>ABS</li><li>PVC</li><li>PET</li><li>PC</li><li>POM</li><li>EVA</li><li>SBS</li><li>POE</li><li>Custom Compound</li></ul>
       <p class="hint">一站式原料采购与技术咨询，支持原厂检测报告与 IMDG 合规包装，样品可快速寄送。</p>
     </section>
   </div>
@@ -169,7 +170,7 @@
   <footer class="foot">
     <div class="foot__left">
       <span class="foot__sw" id="swStatus"><span class="net__dot"></span><span id="swText">离线缓存准备中…</span></span>
-      <span class="foot__ver">v<span id="verText">1.0.0</span> · <span id="year">2026</span></span>
+      <span class="foot__ver">v<span id="verText">1.0.42</span> · <span id="year">2026</span></span>
     </div>
     <div class="foot__right">
       <button class="btn btn--ghost btn--sm" id="updateBtn" type="button" hidden>发现新版本 · 点击更新</button>
@@ -184,13 +185,13 @@
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="js/qr-tables.js?v=1.0.41"></script>
-<script src="js/qr.js?v=1.0.41"></script>
-<script src="js/vcard.js?v=1.0.41"></script>
-<script src="js/config.js?v=1.0.41"></script>
-<script src="js/i18n.js?v=1.0.41"></script>
-<script src="js/i18n-extra.js?v=1.0.41"></script>
-<script src="js/app.js?v=1.0.41"></script>
+<script src="js/qr-tables.js?v=1.0.42"></script>
+<script src="js/qr.js?v=1.0.42"></script>
+<script src="js/vcard.js?v=1.0.42"></script>
+<script src="js/config.js?v=1.0.42"></script>
+<script src="js/i18n.js?v=1.0.42"></script>
+<script src="js/i18n-extra.js?v=1.0.42"></script>
+<script src="js/app.js?v=1.0.42"></script>
 </body>
 </html>
 
