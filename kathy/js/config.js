@@ -1,7 +1,7 @@
 window.CARD = {
   "meta": {
-    "version": "1.0.32",
-    "updatedAt": "2026-12-01",
+    "version": "1.0.33",
+    "updatedAt": "2026-12-02",
     "themeColor": "#0A0A0B"
   },
   "person": {

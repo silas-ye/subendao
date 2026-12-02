@@ -246,6 +246,8 @@
 
   function renderQuote() {
     var grid = $('#quoteCards');
+  /* 构建时已把四格静态写入 HTML，这里先清空再重建，避免两份 */
+  if (grid) grid.innerHTML = '';
     /* var cta = $('#quoteCta'); 按需求不再渲染按钮 */
     if (!grid) return;
 

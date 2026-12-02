@@ -226,6 +226,8 @@ a { color: inherit; }
   mask-image: radial-gradient(130% 92% at 100% 0%, #000, transparent 72%);
 }
 
+.card > * { min-width: 0; }
+
 .card__main { grid-area: main; min-width: 0; }
 
 /* 联系卡：并入身份卡的首屏区域 */
@@ -1397,3 +1399,8 @@ a { color: inherit; }
   unicode-bidi: isolate;
 }
 [dir='rtl'] .ident__company { text-align: right; }
+
+@media (max-width: 519px) {
+  .quote__cards, #quoteCards { grid-template-columns: 1fr; }
+  .qcard, .qcard__value { min-width: 0; overflow-wrap: anywhere; }
+}

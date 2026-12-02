@@ -17,8 +17,11 @@
 
 import datetime
 import json
+from urllib.parse import urlparse
 import os
 import re
+
+NL = chr(10)
 import shutil
 import sys
 
@@ -146,11 +149,13 @@ def sync_version(target, version):
         fh.write(js)
 
 
-def inject_slug(target, slug):
+def inject_slug(target, slug, site_path='/'):
     path = os.path.join(target, 'sw.js')
     with open(path, encoding='utf-8') as fh:
         text = fh.read()
     text = re.sub(r"var SLUG = '[^']*';", "var SLUG = '%s';" % slug, text, count=1)
+    base = site_path + (slug + '/' if slug else '')
+    text = re.sub(r"var BASE = '[^']*';", "var BASE = '%s';" % base, text, count=1)
     with open(path, 'w', encoding='utf-8', newline='\n') as fh:
         fh.write(text)
 
@@ -181,11 +186,11 @@ def apply_avatar(target, card):
     shutil.copy2(src, dst)
 
 
-def render_card(target, card, defaults, site_url, version, updated, is_root):
+def render_card(target, card, defaults, site_url, version, updated, is_root, site_path='/'):
     sync_version(target, version)
     with open(os.path.join(target, 'js', 'config.js'), 'w', encoding='utf-8', newline='\n') as fh:
         fh.write(build_config(card, defaults, site_url, version, updated))
-    inject_slug(target, (card.get('slug') or '').strip())
+    inject_slug(target, (card.get('slug') or '').strip(), site_path)
     write_manifest(target, card, defaults['person']['companyShort'], is_root)
     apply_avatar(target, card)
     if not is_root:
@@ -287,6 +292,9 @@ def main():
         sys.exit(1)
 
     origin = spec['site']['origin']
+    site_path = (urlparse(origin).path or '/')
+    if not site_path.endswith('/'):
+        site_path += '/'
     version = spec['site']['version']
     updated = datetime.date.today().isoformat()
     defaults = spec['defaults']
@@ -315,7 +323,9 @@ def main():
         if not (publish and is_root):
             copy_template(target, avoid_dirs - {slug})
 
-        render_card(target, card, defaults, site_url, version, updated, is_root)
+        bake_identity(target, card, defaults, is_root)
+        bake_identity_css(target)
+        render_card(target, card, defaults, site_url, version, updated, is_root, site_path)
         for alias in card.get('aliases') or []:
             write_redirect(out_root, alias, slug)
         rows.append((slug, card['name'], site_url))
@@ -325,6 +335,101 @@ def main():
     print('\n完成：%d 张名片，输出目录 %s' % (len(spec['cards']), out_root))
     if publish:
         print('下一步：git add -A && git commit -m "..." && git push')
+
+
+
+
+def bake_identity(target, card, defaults, is_root):
+    """把姓名/职位/公司/四格联系方式直接写进静态 HTML。
+
+    不烘焙的话，首屏是模板里的 "Sales Team"，要等 config.js 解析完 JS 才换成真人，
+    慢网下这段"先闪一下主名片"很明显。
+    """
+    path = os.path.join(target, 'index.html')
+    if not os.path.exists(path):
+        return
+    html = open(path, encoding='utf-8').read()
+
+    person = dict(defaults['person'])
+    person.update({k: v for k, v in card.items() if k in ('name', 'title', 'role', 'company')})
+
+    def put(bind, value):
+        nonlocal html
+        if not value:
+            return
+        html = re.sub(r'(data-bind="%s"[^>]*>)(.*?)(<)' % re.escape(bind),
+                      lambda m: m.group(1) + value + m.group(3),
+                      html, count=1, flags=re.S)
+
+    put('person.name', card.get('name'))
+    put('person.title', person.get('title'))
+    put('person.role', person.get('role'))
+    put('person.company', person.get('company'))
+
+    if not is_root:
+        name = card.get('name') or ''
+        html = re.sub(r'<title>.*?</title>',
+                      '<title>%s — %s 电子名片</title>' % (name, person.get('company')),
+                      html, count=1, flags=re.S)
+        html = re.sub(r'(<meta property="og:title" content=")[^"]*(")',
+                      lambda m: m.group(1) + name + ' — ' + person.get('company') + m.group(2),
+                      html, count=1)
+        html = re.sub(r'(<img[^>]*id="avatar"[^>]*alt=")[^"]*(")',
+                      lambda m: m.group(1) + name + m.group(2), html, count=1)
+
+    cards_html = bake_contact_cards(card, defaults)
+    html = re.sub(r'<!--bake:start-->.*?<!--bake:end-->',
+                  '<!--bake:start-->' + cards_html + '<!--bake:end-->',
+                  html, count=1, flags=re.S)
+    if '<!--bake:start-->' not in html:
+        html = html.replace('<div class="quote__cards" id="quoteCards"></div>',
+                            '<div class="quote__cards" id="quoteCards">' + cards_html + '</div>', 1)
+
+    open(path, 'w', encoding='utf-8', newline='\n').write(html)
+
+
+def bake_contact_cards(card, defaults):
+    """按 app.js 的结构生成四格静态标记（脚本运行后会被同内容重建）。"""
+    def esc(v):
+        return (str(v).replace('&', '&amp;').replace('<', '&lt;')
+                .replace('>', '&gt;').replace('"', '&quot;'))
+
+    rows = [
+        ('WHATSAPP', card.get('whatsapp') or ''),
+        ('WECHAT', card.get('wechat') or ''),
+        ('EMAIL', card.get('email') or ''),
+        ('PHONE / CALL', card.get('phone') or ''),
+    ]
+    out = []
+    for label, value in rows:
+        todo = not value
+        cls = 'qcard' + (' qcard--todo' if todo else '')
+        title = '待补充，暂无可复制内容' if todo else '复制 ' + label
+        btn = ('<button class="qcard__copy" type="button"%s title="%s" aria-label="%s"%s>'
+               '<svg class="icon" aria-hidden="true"><use href="#i-copy" xlink:href="#i-copy"></use></svg>'
+               '</button>') % (' disabled' if todo else '', title, title,
+                               '' if todo else ' data-copy="%s"' % esc(value))
+        out.append('<article class="%s"><div class="qcard__head">'
+                   '<span class="qcard__label">%s</span>%s</div>'
+                   '<p class="qcard__value">%s</p></article>'
+                   % (cls, label, btn, '待补充' if todo else esc(value)))
+    return ''.join(out)
+
+
+def bake_identity_css(target):
+    """小屏四格改单列 + 允许网格子项收缩，避免长号码/邮箱撑破卡片。"""
+    path = os.path.join(target, 'css', 'style.css')
+    if not os.path.exists(path):
+        return
+    css = open(path, encoding='utf-8').read()
+    if '.card > * { min-width: 0; }' not in css:
+        css = css.replace('.card__main {', '.card > * { min-width: 0; }' + NL + NL + '.card__main {', 1)
+    if '@media (max-width: 519px) {' + NL + '  .quote__cards' not in css:
+        css += (NL + '@media (max-width: 519px) {' + NL +
+                '  .quote__cards, #quoteCards { grid-template-columns: 1fr; }' + NL +
+                '  .qcard, .qcard__value { min-width: 0; overflow-wrap: anywhere; }' + NL +
+                '}' + NL)
+    open(path, 'w', encoding='utf-8', newline=NL).write(css)
 
 
 if __name__ == '__main__':

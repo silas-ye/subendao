@@ -8,9 +8,12 @@
  * 改动页面后：把 VERSION 加一，用户端会出现「发现新版本」按钮。
  * ========================================================================= */
 
-var VERSION = 'v1.0.32';
-var BUILD = '1.0.32';
+var VERSION = 'v1.0.33';
+var BUILD = '1.0.33';
 var SLUG = 'aaron';   // 多名片部署时由构建脚本注入（如 'wang'），保证同域下互不覆盖
+/* 本名片自己的目录前缀，由构建脚本注入。用来阻止根名片的 SW 接管子名片页面，
+   否则子名片慢网时会回落到根名片的 index.html，先闪一下别人的内容。 */
+var BASE = '/subendao/aaron/';
 var PREFIX = 'card-' + (SLUG ? SLUG + '-' : '');
 var CACHE = PREFIX + VERSION;
 
@@ -18,14 +21,14 @@ var ASSETS = [
   './',
   './index.html',
   './manifest.webmanifest',
-  './css/style.css?v=1.0.32',
-  './js/config.js?v=1.0.32',
-  './js/i18n-extra.js?v=1.0.32',
-  './js/i18n.js?v=1.0.32',
-  './js/vcard.js?v=1.0.32',
-  './js/qr.js?v=1.0.32',
-  './js/qr-tables.js?v=1.0.32',
-  './js/app.js?v=1.0.32',
+  './css/style.css?v=1.0.33',
+  './js/config.js?v=1.0.33',
+  './js/i18n-extra.js?v=1.0.33',
+  './js/i18n.js?v=1.0.33',
+  './js/vcard.js?v=1.0.33',
+  './js/qr.js?v=1.0.33',
+  './js/qr-tables.js?v=1.0.33',
+  './js/app.js?v=1.0.33',
   './assets/avatar.png',
   './assets/brand-mark.png',
   './assets/logo-mark.svg',
@@ -85,6 +88,8 @@ self.addEventListener('fetch', function (event) {
 
   var url = new URL(request.url);
   if (url.origin !== self.location.origin) return; // 站外资源交给浏览器
+  /* 只处理本层目录：更深一层就是别的名片，交给它自己的 SW */
+  if (!isOwnPath(url.pathname)) return;
 
   /* 页面、样式、脚本一律先走网络：否则改了内容访客会长时间看到旧版本。
      图片和字体体积大、变动少，仍用缓存优先 + 后台更新。 */
@@ -96,6 +101,20 @@ self.addEventListener('fetch', function (event) {
   }
 });
 
+/* 本名片目录下的页面与资源（不含更深一层的子名片目录） */
+var OWN_DIRS = ['assets/', 'css/', 'js/'];
+var OWN_FILES = ['', 'index.html', '404.html', 'sw.js', 'manifest.webmanifest', 'robots.txt'];
+
+function isOwnPath(pathname) {
+  if (pathname.indexOf(BASE) !== 0) return false;
+  var rest = pathname.slice(BASE.length);
+  if (OWN_FILES.indexOf(rest) >= 0) return true;
+  for (var i = 0; i < OWN_DIRS.length; i++) {
+    if (rest.indexOf(OWN_DIRS[i]) === 0) return true;
+  }
+  return false;
+}
+
 function networkFirst(request) {
   return caches.open(CACHE).then(async function (cache) {
     try {
@@ -106,7 +125,8 @@ function networkFirst(request) {
     } catch (err) {
       return (
         (await cache.match(request)) ||
-        (await cache.match('./index.html')) ||
+        (await cache.match(BASE)) ||
+        (await cache.match(BASE + 'index.html')) ||
         new Response('离线且没有缓存副本', {
           status: 503,
           headers: { 'Content-Type': 'text/plain; charset=utf-8' },
