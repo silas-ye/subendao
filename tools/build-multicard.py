@@ -459,6 +459,35 @@ def bake_panels(target, card, defaults):
 INLINE_LIMIT = 24 * 1024
 
 
+
+def optimize_avatar(path, max_px=256, colors=256):
+    """把过大的头像压到 256px / 256 色。
+
+    头像在页面上最大只显示 98px（2x 屏 196px），原图 320px、几十 KB 纯属浪费，
+    而且它正是首屏「logo 慢一拍」的主因。压缩后通常 5–7 KB，可以随 HTML 内联。
+    没有装 Pillow 时静默跳过，不影响构建。
+    """
+    try:
+        from PIL import Image
+    except Exception:
+        return
+    before = os.path.getsize(path)
+    if before <= INLINE_LIMIT:
+        return
+    try:
+        im = Image.open(path).convert('RGBA')
+        im.thumbnail((max_px, max_px), Image.LANCZOS)
+        tmp = path + '.tmp'
+        im.quantize(colors=colors, method=Image.FASTOCTREE).save(tmp, 'PNG', optimize=True)
+        if os.path.getsize(tmp) < before:
+            os.replace(tmp, path)
+            print('  · avatar 压缩 %.1f KB → %.1f KB' % (before / 1024.0, os.path.getsize(path) / 1024.0))
+        else:
+            os.remove(tmp)
+    except Exception as exc:
+        print('  ! avatar 压缩失败，保留原图:', exc)
+
+
 def bake_inline_images(target):
     """顶部/密码页 logo 直接内联；头像小于 24KB 也内联，否则用 preload 抢优先级。"""
     path = os.path.join(target, 'index.html')
@@ -474,9 +503,8 @@ def bake_inline_images(target):
             cache[rel] = 'data:image/png;base64,' + base64.b64encode(raw).decode('ascii')
         return cache[rel]
 
-    # logo：两张都小，一律内联
-    for marker, rel in (('gate__mark', 'assets/brand-mark.png'),
-                        ('brand__mark', 'assets/brand-mark.png')):
+    # 顶栏 logo 内联；密码页那张很少用到，保留外链省 10KB
+    for marker, rel in (('brand__mark', 'assets/brand-mark.png'),):
         img_path = os.path.join(target, rel)
         if not os.path.exists(img_path):
             continue
@@ -489,6 +517,7 @@ def bake_inline_images(target):
     # 头像：够小就内联，否则提前 preload，别等 CSS/JS 之后才发现它
     avatar = os.path.join(target, 'assets/avatar.png')
     if os.path.exists(avatar):
+        optimize_avatar(avatar)
         size = os.path.getsize(avatar)
         if size <= INLINE_LIMIT:
             pattern = r'(<img[^>]*id="avatar"[^>]*src=")[^"]*(")'
