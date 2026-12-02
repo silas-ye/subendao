@@ -31,8 +31,8 @@
   --ink-2: #101012;
   --ink-3: #191919;
   --paper: #f2eee6;
-  --paper-dim: rgba(242, 238, 230, 0.66);
-  --orange: #b8b8b1;
+  --paper-dim: rgba(242, 238, 230, 0.78);
+  --orange: #c9c9c2;
   --orange-soft: rgba(184, 184, 177, 0.16);
   --line: rgba(242, 238, 230, 0.11);
 
@@ -336,7 +336,7 @@ a { color: inherit; }
 .langbar__caret {
   width: 9px;
   height: 5.4px;
-  color: rgba(242, 238, 230, 0.68);
+  color: rgba(242, 238, 230, 0.78);
   transition: transform 0.2s ease;
 }
 
@@ -388,7 +388,7 @@ a { color: inherit; }
   font-style: normal;
   font-size: 8.5px;
   letter-spacing: 0.1em;
-  color: rgba(242, 238, 230, 0.5);
+  color: rgba(242, 238, 230, 0.64);
 }
 
 .langmenu__item.is-active {
@@ -415,7 +415,7 @@ a { color: inherit; }
   color: var(--paper-dim);
 }
 
-.eyebrow span { color: rgba(154, 154, 148, 0.8); }
+.eyebrow span { color: rgba(201, 201, 194, 0.88); }
 
 .ident__name {
   margin: 0;
@@ -581,7 +581,7 @@ a { color: inherit; }
   font-size: 12px;
   letter-spacing: 0.16em;
   white-space: nowrap;
-  color: rgba(242, 238, 230, 0.58);
+  color: rgba(242, 238, 230, 0.70);
   animation: slide 30s linear infinite;
 }
 
@@ -589,7 +589,7 @@ a { color: inherit; }
 .strip__track span::after {
   content: '·';
   margin: 0 13px;
-  color: rgba(154, 154, 148, 0.6);
+  color: rgba(201, 201, 194, 0.74);
 }
 
 /* ============================ 面板 ============================ */
@@ -637,7 +637,7 @@ a { color: inherit; }
   margin: 0 0 16px;
   font-size: 12.5px;
   line-height: 1.8;
-  color: rgba(242, 238, 230, 0.66);
+  color: rgba(242, 238, 230, 0.78);
 }
 
 .facts {
@@ -653,7 +653,7 @@ a { color: inherit; }
   font-size: 9px;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: rgba(242, 238, 230, 0.56);
+  color: rgba(242, 238, 230, 0.68);
   white-space: nowrap;
 }
 
@@ -668,7 +668,7 @@ a { color: inherit; }
   border-radius: 4px;
   font-size: 8.5px;
   letter-spacing: 0.14em;
-  color: rgba(242, 238, 230, 0.68);
+  color: rgba(242, 238, 230, 0.78);
 }
 
 /* 联系方式列表 */
@@ -701,7 +701,7 @@ a { color: inherit; }
   font-size: 8.5px;
   letter-spacing: 0.15em;
   text-transform: uppercase;
-  color: rgba(242, 238, 230, 0.54);
+  color: rgba(242, 238, 230, 0.78);
 }
 
 .row__value {
@@ -743,7 +743,7 @@ a { color: inherit; }
   margin: 13px 0 0;
   font-size: 10.5px;
   line-height: 1.6;
-  color: rgba(242, 238, 230, 0.52);
+  color: rgba(242, 238, 230, 0.74);
 }
 
 /* ============================ 页脚 ============================ */
@@ -757,7 +757,7 @@ a { color: inherit; }
   padding-top: 14px;
   border-top: 1px solid rgba(242, 238, 230, 0.08);
   font-size: 10.5px;
-  color: rgba(242, 238, 230, 0.52);
+  color: rgba(242, 238, 230, 0.74);
 }
 
 .foot__left { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
@@ -805,7 +805,7 @@ a { color: inherit; }
 .quote > * { position: relative; z-index: 1; }
 
 .eyebrow--onfill { color: var(--orange); }
-.eyebrow--onfill span { color: rgba(154, 154, 148, 0.55); }
+.eyebrow--onfill span { color: rgba(201, 201, 194, 0.70); }
 
 .quote__title {
   margin: 0 0 14px;
@@ -822,7 +822,7 @@ a { color: inherit; }
   max-width: 46ch;
   font-size: 13px;
   line-height: 1.75;
-  color: rgba(242, 238, 230, 0.66);
+  color: rgba(242, 238, 230, 0.78);
 }
 
 .quote__strong {
@@ -856,7 +856,7 @@ a { color: inherit; }
 .quote__stat span {
   font-size: 9.5px;
   letter-spacing: 0.12em;
-  color: rgba(242, 238, 230, 0.64);
+  color: rgba(242, 238, 230, 0.74);
 }
 
 .btn--paper {
@@ -919,7 +919,7 @@ a { color: inherit; }
   font-size: 12px;
   font-weight: 800;
   letter-spacing: 0.1em;
-  color: rgba(242, 238, 230, 0.66);
+  color: rgba(242, 238, 230, 0.78);
 }
 
 .qcard__icon svg {
@@ -1025,7 +1025,7 @@ a { color: inherit; }
   font-family: var(--body);
   font-size: 12.5px;
   font-weight: 400;
-  color: rgba(242, 238, 230, 0.56);
+  color: rgba(242, 238, 230, 0.68);
   letter-spacing: 0.02em;
 }
 
@@ -1096,7 +1096,7 @@ a { color: inherit; }
   font-size: 9.5px;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: rgba(242, 238, 230, 0.45);
+  color: rgba(242, 238, 230, 0.60);
 }
 
 .editor__badge.is-done { color: #7ee2a8; border-color: rgba(126, 226, 168, 0.35); }
@@ -1109,7 +1109,7 @@ a { color: inherit; }
   font-size: 9px;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: rgba(242, 238, 230, 0.42);
+  color: rgba(242, 238, 230, 0.58);
 }
 
 .field__input {
@@ -1138,13 +1138,13 @@ a { color: inherit; }
   margin: 12px 0 0;
   font-size: 10.5px;
   line-height: 1.7;
-  color: rgba(242, 238, 230, 0.54);
+  color: rgba(242, 238, 230, 0.78);
 }
 
 .editor__note code {
   font-family: ui-monospace, Consolas, monospace;
   font-size: 10px;
-  color: rgba(154, 154, 148, 0.8);
+  color: rgba(201, 201, 194, 0.88);
 }
 
 @media (min-width: 560px) {
@@ -1332,7 +1332,7 @@ a { color: inherit; }
     border-radius: 11px;
   }
 
-  .hero__contacts .qcard__label { font-size: 13px; font-weight: 800; letter-spacing: 0.05em; line-height: 1.2; color: rgba(242, 238, 230, 0.66); }
+  .hero__contacts .qcard__label { font-size: 13px; font-weight: 800; letter-spacing: 0.05em; line-height: 1.2; color: rgba(242, 238, 230, 0.78); }
   .hero__contacts .qcard__value { font-size: 15px; line-height: 1.35; letter-spacing: 0.02em; }
   .hero__contacts .qcard__btns { gap: 5px; margin-top: 2px; }
   .hero__contacts .qcard__btns .mini { font-size: 9.5px; padding: 2px 6px; line-height: 1.4; }
